@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build artifacts
+dist/
+build/
+out/
+.next/
+.nuxt/
+coverage/
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+credentials.json
+token.json
+secrets/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Databases (local)
+*.sqlite
+*.db
+
+# Temporary files
+.tmp/
+tmp/
+temp/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE files (keep .vscode/extensions.json and .vscode/launch.json)
+.idea/
+*.swp
+*.swo
+.vscode/settings.json
+
+# Docker overrides
+docker-compose.override.yml
+
+# AI audit trail (auto-generated, don't commit)
+.ai-context/prompt_history.md

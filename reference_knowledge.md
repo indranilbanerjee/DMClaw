@@ -1,0 +1,13 @@
+https://github.com/openclaw/openclaw
+https://github.com/vishalgojha/social-flow
+https://github.com/indranilbanerjee/neels-plugins
+https://github.com/remotion-dev/remotion
+https://github.com/obra/superpowers
+https://github.com/thedotmack/claude-mem
+https://github.com/affaan-m/everything-claude-code
+https://github.com/czlonkowski/n8n-mcp
+https://github.com/xai-org/x-algorithm
+https://github.com/pguso/agents-from-scratch
+https://www.makingsoftware.com/
+https://github.com/googleworkspace/cli
+https://github.com/nibzard/awesome-agentic-patterns

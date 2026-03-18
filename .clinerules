@@ -1,0 +1,20 @@
+# DMClaw — Cline Rules
+# Read `AGENTS.md` in the project root for complete project context.
+
+## Project
+DMClaw — Vertical AI OS for digital marketing agencies. Forked from OpenClaw.
+TypeScript monorepo (pnpm), Node.js >= 22, PostgreSQL + pgvector, Redis + BullMQ, Next.js 15.
+
+## Deep Context Files
+- `AGENTS.md` — Full instructions (READ THIS FIRST)
+- `.ai-context/` — Project knowledge base
+- `.agent/rules/` — Coding standards
+- `.agent/workflows/` — Reusable templates
+
+## Key Rules
+- TypeScript strict mode. No `any`. Zod for validation. Pino for logging.
+- Tenant-scoped logging: always include `agencyId` + `brandId`.
+- Brand isolation is sacred. No cross-brand context leakage.
+- Conventional commits: `feat:`, `fix:`, `chore:`, `refactor:`.
+- No AI-generated comments or commit messages.
+- Current Phase: Phase 0 — Fork & Foundation.

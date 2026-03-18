@@ -1,0 +1,74 @@
+# ==========================================
+# DMClaw AI Agent Ignore File
+# ==========================================
+# Files and directories that AI agents should skip when scanning the workspace.
+# This prevents wasting tokens on irrelevant, large, or sensitive content.
+
+# 1. Heavy Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 2. Build Artifacts & Caches
+dist/
+build/
+out/
+.next/
+.nuxt/
+coverage/
+.cache/
+.turbo/
+.tsbuildinfo
+
+# 3. Environment Variables & Secrets
+.env
+.env.*
+*.pem
+*.key
+*.cert
+credentials.json
+token.json
+secrets/
+
+# 4. Logs & Local Databases
+logs/
+*.log
+npm-debug.log*
+*.sqlite
+*.db
+
+# 5. Media & Static Assets
+public/assets/
+images/
+*.svg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mp3
+*.ico
+*.woff
+*.woff2
+
+# 6. AI Audit Trail (Prevents recursive reading)
+.ai-context/prompt_history.md
+
+# 7. Temporary & Intermediate Files
+.tmp/
+tmp/
+temp/
+
+# 8. Docker & Infrastructure
+*.tar
+*.gz
+docker-compose.override.yml
+
+# 9. IDE & OS Files
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

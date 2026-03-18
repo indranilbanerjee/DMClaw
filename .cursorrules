@@ -1,0 +1,26 @@
+# DMClaw — Cursor Rules
+# This file ensures Cursor AI agents understand the DMClaw project.
+# The full instructions are in AGENTS.md — read it first.
+
+## Quick Start
+Read `AGENTS.md` in the project root for complete project context, architecture, tech stack, coding standards, and architectural guardrails.
+
+## Deep Context
+- `.ai-context/project_context.md` — What DMClaw is
+- `.ai-context/architecture.md` — System design
+- `.ai-context/BRD.md` — Business requirements
+- `.agent/rules/dmclaw-standards.md` — Coding standards
+- `.agent/workflows/` — Reusable workflow templates
+
+## Key Rules
+- TypeScript strict mode. No `any` types.
+- pnpm monorepo. Packages under `packages/`.
+- Zod for all runtime validation.
+- Pino for logging. Every log includes `agencyId` + `brandId`.
+- No AI-generated comments or commit messages.
+- Brand isolation is sacred — never leak context between brands.
+- YAML configs validated with Zod schemas at startup.
+- Conventional commits: `feat:`, `fix:`, `chore:`, `refactor:`.
+
+## Current Phase
+Phase 0 — Fork & Foundation. Stripping OpenClaw, rebranding, getting Gateway to boot.

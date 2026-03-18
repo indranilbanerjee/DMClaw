@@ -8,10 +8,11 @@ After you successfully complete any task, code generation, or significant analys
 
 ```markdown
 ### [YYYY-MM-DD HH:MM]
+
 **User Request:** (Summarize the original prompt in one sentence)
 **Agent Action:** (Briefly describe what you did, the files you modified, or the solution you provided)
 **Phase:** (Current build phase, e.g., Phase 0, Phase 1)
-**Packages Affected:** (List @dmclaw/* packages touched, if any)
+**Packages Affected:** (List @dmclaw/\* packages touched, if any)
 ```
 
 ## Rules

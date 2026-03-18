@@ -299,10 +299,7 @@ export function triggerDMClawRestart(): RestartAttempt {
 
   const tried: string[] = [];
   if (process.platform === "linux") {
-    const unit = normalizeSystemdUnit(
-      process.env.DMCLAW_SYSTEMD_UNIT,
-      process.env.DMCLAW_PROFILE,
-    );
+    const unit = normalizeSystemdUnit(process.env.DMCLAW_SYSTEMD_UNIT, process.env.DMCLAW_PROFILE);
     const userArgs = ["--user", "restart", unit];
     tried.push(`systemctl ${userArgs.join(" ")}`);
     const userRestart = spawnSync("systemctl", userArgs, {
@@ -341,8 +338,7 @@ export function triggerDMClawRestart(): RestartAttempt {
   }
 
   const label =
-    process.env.DMCLAW_LAUNCHD_LABEL ||
-    resolveGatewayLaunchAgentLabel(process.env.DMCLAW_PROFILE);
+    process.env.DMCLAW_LAUNCHD_LABEL || resolveGatewayLaunchAgentLabel(process.env.DMCLAW_PROFILE);
   const uid = typeof process.getuid === "function" ? process.getuid() : undefined;
   const domain = uid !== undefined ? `gui/${uid}` : "gui/501";
   const target = `${domain}/${label}`;

@@ -2,7 +2,13 @@
   "name": "dmclaw",
   "version": "0.0.1",
   "description": "Vertical AI operating system for digital marketing",
-  "keywords": ["digital-marketing", "ai", "agency", "content", "seo"],
+  "keywords": [
+    "agency",
+    "ai",
+    "content",
+    "digital-marketing",
+    "seo"
+  ],
   "homepage": "https://github.com/indranilbanerjee/DMClaw#readme",
   "bugs": {
     "url": "https://github.com/indranilbanerjee/DMClaw/issues"
@@ -174,6 +180,8 @@
     "deadcode:ts-prune": "pnpm dlx ts-prune src extensions scripts",
     "deadcode:ts-unused": "pnpm dlx ts-unused-exports tsconfig.json --ignoreTestFiles --exitWithCount",
     "dev": "node scripts/run-node.mjs",
+    "dmclaw": "node scripts/run-node.mjs",
+    "dmclaw:rpc": "node scripts/run-node.mjs agent --mode rpc --json",
     "docs:bin": "node scripts/build-docs-list.mjs",
     "docs:check-links": "node scripts/docs-link-audit.mjs",
     "docs:dev": "cd docs && mint dev",
@@ -222,8 +230,6 @@
     "mac:package": "bash scripts/package-mac-app.sh",
     "mac:restart": "bash scripts/restart-mac.sh",
     "moltbot:rpc": "node scripts/run-node.mjs agent --mode rpc --json",
-    "dmclaw": "node scripts/run-node.mjs",
-    "dmclaw:rpc": "node scripts/run-node.mjs agent --mode rpc --json",
     "plugins:sync": "node --import tsx scripts/sync-plugin-versions.ts",
     "prepack": "pnpm build && pnpm ui:build",
     "prepare": "command -v git >/dev/null 2>&1 && git rev-parse --is-inside-work-tree >/dev/null 2>&1 && git config core.hooksPath git-hooks || exit 0",

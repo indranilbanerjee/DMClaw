@@ -94,8 +94,7 @@ describe("resolveDMClawPackageRoot", () => {
   let resolveDMClawPackageRootSync: typeof import("./dmclaw-root.js").resolveDMClawPackageRootSync;
 
   beforeAll(async () => {
-    ({ resolveDMClawPackageRoot, resolveDMClawPackageRootSync } =
-      await import("./dmclaw-root.js"));
+    ({ resolveDMClawPackageRoot, resolveDMClawPackageRootSync } = await import("./dmclaw-root.js"));
   });
 
   beforeEach(() => {

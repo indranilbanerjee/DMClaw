@@ -244,19 +244,13 @@ describe("diagnostics-otel service", () => {
     });
 
     expect(telemetryState.counters.get("dmclaw.webhook.received")?.add).toHaveBeenCalled();
-    expect(
-      telemetryState.histograms.get("dmclaw.webhook.duration_ms")?.record,
-    ).toHaveBeenCalled();
+    expect(telemetryState.histograms.get("dmclaw.webhook.duration_ms")?.record).toHaveBeenCalled();
     expect(telemetryState.counters.get("dmclaw.message.queued")?.add).toHaveBeenCalled();
     expect(telemetryState.counters.get("dmclaw.message.processed")?.add).toHaveBeenCalled();
-    expect(
-      telemetryState.histograms.get("dmclaw.message.duration_ms")?.record,
-    ).toHaveBeenCalled();
+    expect(telemetryState.histograms.get("dmclaw.message.duration_ms")?.record).toHaveBeenCalled();
     expect(telemetryState.histograms.get("dmclaw.queue.wait_ms")?.record).toHaveBeenCalled();
     expect(telemetryState.counters.get("dmclaw.session.stuck")?.add).toHaveBeenCalled();
-    expect(
-      telemetryState.histograms.get("dmclaw.session.stuck_age_ms")?.record,
-    ).toHaveBeenCalled();
+    expect(telemetryState.histograms.get("dmclaw.session.stuck_age_ms")?.record).toHaveBeenCalled();
     expect(telemetryState.counters.get("dmclaw.run.attempt")?.add).toHaveBeenCalled();
 
     const spanNames = telemetryState.tracer.startSpan.mock.calls.map((call) => call[0]);

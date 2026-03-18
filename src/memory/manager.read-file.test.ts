@@ -7,10 +7,7 @@ import { resetEmbeddingMocks } from "./embedding.test-mocks.js";
 import type { MemoryIndexManager } from "./index.js";
 import { getRequiredMemoryIndexManager } from "./test-manager-helpers.js";
 
-function createMemorySearchCfg(options: {
-  workspaceDir: string;
-  indexPath: string;
-}): DMClawConfig {
+function createMemorySearchCfg(options: { workspaceDir: string; indexPath: string }): DMClawConfig {
   return {
     agents: {
       defaults: {

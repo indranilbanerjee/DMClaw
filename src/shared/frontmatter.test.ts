@@ -51,9 +51,7 @@ describe("shared/frontmatter", () => {
 
   test("resolveDMClawManifestBlock returns undefined for invalid input", () => {
     expect(resolveDMClawManifestBlock({ frontmatter: {} })).toBeUndefined();
-    expect(
-      resolveDMClawManifestBlock({ frontmatter: { metadata: "not-json5" } }),
-    ).toBeUndefined();
+    expect(resolveDMClawManifestBlock({ frontmatter: { metadata: "not-json5" } })).toBeUndefined();
     expect(resolveDMClawManifestBlock({ frontmatter: { metadata: "123" } })).toBeUndefined();
     expect(resolveDMClawManifestBlock({ frontmatter: { metadata: "[]" } })).toBeUndefined();
     expect(
@@ -78,10 +76,7 @@ describe("shared/frontmatter", () => {
       config: [],
     });
     expect(resolveDMClawManifestRequires({})).toBeUndefined();
-    expect(resolveDMClawManifestOs({ os: [" darwin ", "linux", ""] })).toEqual([
-      "darwin",
-      "linux",
-    ]);
+    expect(resolveDMClawManifestOs({ os: [" darwin ", "linux", ""] })).toEqual(["darwin", "linux"]);
   });
 
   it("parses and applies install common fields", () => {
@@ -146,10 +141,7 @@ describe("shared/frontmatter", () => {
       kind: "npm",
     });
     expect(
-      applyDMClawManifestInstallCommonFields(
-        { id: "keep", label: "Keep", bins: ["bun"] },
-        parsed!,
-      ),
+      applyDMClawManifestInstallCommonFields({ id: "keep", label: "Keep", bins: ["bun"] }, parsed!),
     ).toEqual({
       id: "keep",
       label: "Keep",

@@ -439,8 +439,8 @@ dmclaw pairing list feishu
 
 ## Gateway management commands
 
-| Command                    | Description                   |
-| -------------------------- | ----------------------------- |
+| Command                  | Description                   |
+| ------------------------ | ----------------------------- |
 | `dmclaw gateway status`  | Show gateway status           |
 | `dmclaw gateway install` | Install/start gateway service |
 | `dmclaw gateway stop`    | Stop gateway service          |

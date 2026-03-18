@@ -13,10 +13,7 @@ export function buildNpmResolutionInstallFields(
   return buildNpmResolutionFields(resolution);
 }
 
-export function recordPluginInstall(
-  cfg: DMClawConfig,
-  update: PluginInstallUpdate,
-): DMClawConfig {
+export function recordPluginInstall(cfg: DMClawConfig, update: PluginInstallUpdate): DMClawConfig {
   const { pluginId, ...record } = update;
   const installs = {
     ...cfg.plugins?.installs,

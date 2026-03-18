@@ -140,9 +140,7 @@ function createSignalAccountOverrideCfg(): DMClawConfig {
   } as DMClawConfig;
 }
 
-function createDiscordModerationOverrideCfg(params?: {
-  channelsEnabled?: boolean;
-}): DMClawConfig {
+function createDiscordModerationOverrideCfg(params?: { channelsEnabled?: boolean }): DMClawConfig {
   const accountActions = params?.channelsEnabled
     ? { moderation: true, channels: true }
     : { moderation: true };

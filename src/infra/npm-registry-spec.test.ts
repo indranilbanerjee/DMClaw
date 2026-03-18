@@ -31,12 +31,8 @@ describe("npm registry spec validation", () => {
     expect(validateRegistryNpmSpec("git+ssh://github.com/dmclaw/dmclaw")).toContain(
       "URLs are not allowed",
     );
-    expect(validateRegistryNpmSpec("@dmclaw/voice-call@")).toContain(
-      "missing version/tag after @",
-    );
-    expect(validateRegistryNpmSpec("@dmclaw/voice-call@../beta")).toContain(
-      "invalid version/tag",
-    );
+    expect(validateRegistryNpmSpec("@dmclaw/voice-call@")).toContain("missing version/tag after @");
+    expect(validateRegistryNpmSpec("@dmclaw/voice-call@../beta")).toContain("invalid version/tag");
   });
 });
 

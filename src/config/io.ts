@@ -1383,10 +1383,7 @@ export function clearConfigCache(): void {
   configCache = null;
 }
 
-export function setRuntimeConfigSnapshot(
-  config: DMClawConfig,
-  sourceConfig?: DMClawConfig,
-): void {
+export function setRuntimeConfigSnapshot(config: DMClawConfig, sourceConfig?: DMClawConfig): void {
   runtimeConfigSnapshot = config;
   runtimeConfigSourceSnapshot = sourceConfig ?? null;
   clearConfigCache();

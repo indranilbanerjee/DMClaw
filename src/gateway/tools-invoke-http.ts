@@ -211,9 +211,7 @@ export async function handleToolsInvokeHttpRequest(
     !rawSessionKey || rawSessionKey === "main" ? resolveMainSessionKey(cfg) : rawSessionKey;
 
   // Resolve message channel/account hints (optional headers) for policy inheritance.
-  const messageChannel = normalizeMessageChannel(
-    getHeader(req, "x-dmclaw-message-channel") ?? "",
-  );
+  const messageChannel = normalizeMessageChannel(getHeader(req, "x-dmclaw-message-channel") ?? "");
   const accountId = getHeader(req, "x-dmclaw-account-id")?.trim() || undefined;
   const agentTo = getHeader(req, "x-dmclaw-message-to")?.trim() || undefined;
   const agentThreadId = getHeader(req, "x-dmclaw-thread-id")?.trim() || undefined;

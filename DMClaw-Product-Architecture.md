@@ -100,26 +100,26 @@ A traditional 200-person digital marketing agency has the following organization
 
 ### 3.2 How DMClaw Compresses It
 
-| Traditional Agency Role | DMClaw Equivalent | Who Does It |
-|---|---|---|
-| CEO/Founder vision & strategy | Agency Soul configuration + Strategy capability | Human (1 person) |
-| VP Delivery oversight | Orchestrator + quality gates + dashboards | AI (automated) |
-| VP Sales pipeline management | Sales capability + CRM integrations | AI + Human (for relationships) |
-| Pod leads / Account managers | Brand context + client SOP configs + orchestrator routing | AI (automated) |
-| Department heads (quality) | Capability-level quality gates + methodology configs | AI (automated, human-configurable) |
-| Senior PMs (coordination) | Orchestrator task dispatching + progress tracking | AI (automated) |
-| Junior PMs, Asst PMs | Eliminated — coordination overhead doesn't exist when AI coordinates | N/A |
-| SEO specialists | SEO capability (audits, research, technical, tracking) | AI (human reviews strategy) |
-| Content writers | Content capability / ContentForge (research → draft → review → optimize) | AI (human approves final) |
-| PPC managers | Ads capability (campaign setup, optimization, reporting) | AI (human sets budgets/strategy) |
-| Creative designers | Creative capability (using generative AI + design systems) | AI (human art-directs) |
-| Data analysts | Analytics capability (automated dashboards, insights, reports) | AI (automated) |
-| HR team | Eliminated — AI capabilities don't need hiring, reviews, or leave management | N/A |
-| Finance team | Reduced to 1 human + AI (invoicing, P&L tracking, budget monitoring) | AI + Human (1 person) |
-| Customer Success | Client comms capability + health scoring | AI + Human (for key relationships) |
-| Interns, support staff | Eliminated — no grunt work to delegate | N/A |
+| Traditional Agency Role       | DMClaw Equivalent                                                            | Who Does It                        |
+| ----------------------------- | ---------------------------------------------------------------------------- | ---------------------------------- |
+| CEO/Founder vision & strategy | Agency Soul configuration + Strategy capability                              | Human (1 person)                   |
+| VP Delivery oversight         | Orchestrator + quality gates + dashboards                                    | AI (automated)                     |
+| VP Sales pipeline management  | Sales capability + CRM integrations                                          | AI + Human (for relationships)     |
+| Pod leads / Account managers  | Brand context + client SOP configs + orchestrator routing                    | AI (automated)                     |
+| Department heads (quality)    | Capability-level quality gates + methodology configs                         | AI (automated, human-configurable) |
+| Senior PMs (coordination)     | Orchestrator task dispatching + progress tracking                            | AI (automated)                     |
+| Junior PMs, Asst PMs          | Eliminated — coordination overhead doesn't exist when AI coordinates         | N/A                                |
+| SEO specialists               | SEO capability (audits, research, technical, tracking)                       | AI (human reviews strategy)        |
+| Content writers               | Content capability / ContentForge (research → draft → review → optimize)     | AI (human approves final)          |
+| PPC managers                  | Ads capability (campaign setup, optimization, reporting)                     | AI (human sets budgets/strategy)   |
+| Creative designers            | Creative capability (using generative AI + design systems)                   | AI (human art-directs)             |
+| Data analysts                 | Analytics capability (automated dashboards, insights, reports)               | AI (automated)                     |
+| HR team                       | Eliminated — AI capabilities don't need hiring, reviews, or leave management | N/A                                |
+| Finance team                  | Reduced to 1 human + AI (invoicing, P&L tracking, budget monitoring)         | AI + Human (1 person)              |
+| Customer Success              | Client comms capability + health scoring                                     | AI + Human (for key relationships) |
+| Interns, support staff        | Eliminated — no grunt work to delegate                                       | N/A                                |
 
-**Net result:** A solo founder + DMClaw matches the *output* of a 50-person agency. A 5-person team + DMClaw matches a 200-person agency. A 200-person agency + DMClaw operates at 500-person capacity.
+**Net result:** A solo founder + DMClaw matches the _output_ of a 50-person agency. A 5-person team + DMClaw matches a 200-person agency. A 200-person agency + DMClaw operates at 500-person capacity.
 
 ### 3.3 What Cannot Be Compressed
 
@@ -129,7 +129,7 @@ Some functions remain human because they require judgment, trust, or legal perso
 - **Client relationships** — signing contracts, building trust in meetings, handling emotional escalations, reading body language in a pitch. Humans buy from humans.
 - **High-stakes judgment calls** — "Should we fire this client?", "Is this campaign too risky?", "Do we pivot our positioning?" These require wisdom, not computation.
 - **Legal accountability** — someone must sign the contract, own the compliance, be liable. AI can prepare, draft, and check — but a human signs.
-- **Creative direction** — AI generates, but a human decides whether it *feels* right. The soul of brand work is human sensibility.
+- **Creative direction** — AI generates, but a human decides whether it _feels_ right. The soul of brand work is human sensibility.
 
 ---
 
@@ -141,9 +141,9 @@ This section documents the organizational reality that DMClaw's intelligence is 
 
 A digital marketing agency operates as a **matrix organization** with two simultaneous axes:
 
-**Vertical Axis — Pods (Client-Facing):** Pods are teams organized around client relationships. A pod is led by a Senior PM or Team Lead and handles 3-5 client accounts. The pod owns the client relationship, the contract, the SLAs, the deliverable schedule. Pod members know the client's preferences, their internal stakeholders, their approval quirks. Pods own the *what* and *when* — what gets delivered and by when.
+**Vertical Axis — Pods (Client-Facing):** Pods are teams organized around client relationships. A pod is led by a Senior PM or Team Lead and handles 3-5 client accounts. The pod owns the client relationship, the contract, the SLAs, the deliverable schedule. Pod members know the client's preferences, their internal stakeholders, their approval quirks. Pods own the _what_ and _when_ — what gets delivered and by when.
 
-**Horizontal Axis — Departments (Functional Specialization):** Departments are teams organized around craft expertise. The SEO department, the Content/Copy department, the Ads/PPC department, the Creative/Design department, the Development department, the Video department, the Strategy department. Each department has its own head, its own team hierarchy, its own quality standards, its own KPIs, and its own methodology. Departments own the *how* — how work gets done to professional standards.
+**Horizontal Axis — Departments (Functional Specialization):** Departments are teams organized around craft expertise. The SEO department, the Content/Copy department, the Ads/PPC department, the Creative/Design department, the Development department, the Video department, the Strategy department. Each department has its own head, its own team hierarchy, its own quality standards, its own KPIs, and its own methodology. Departments own the _how_ — how work gets done to professional standards.
 
 **The Intersection:** Work happens at the intersection of pods and departments. When Pod A's pharma client needs an SEO audit, the request goes laterally from the pod to the SEO department. The SEO specialist assigned to this task has **dual accountability** — to the SEO department head for craft quality and methodology adherence, and to the Pod A lead for meeting the client's specific requirements and timeline.
 
@@ -232,6 +232,7 @@ DMClaw must work for ALL of these — configurable from "zero structure" to "ful
 In this mode, DMClaw IS the agency. The human(s) provide vision, sign clients, build relationships, and make judgment calls. Everything else — content production, SEO audits, ad campaign management, reporting, client communications, analytics, invoicing prompts — is handled by DMClaw.
 
 **How it works:**
+
 - The founder configures the Agency Soul (vision, standards, pricing model, service offerings).
 - When a new client is signed, the founder creates a Brand Context — uploading brand guidelines, contract terms, SOPs, compliance requirements, and defining the approval workflow (which may be as simple as "notify me on WhatsApp when something is ready to publish").
 - The founder inputs campaign briefs or strategy directions. DMClaw's orchestrator decomposes these into capability tasks, executes them through the pipeline (with quality gates at each stage), and produces deliverables.
@@ -245,6 +246,7 @@ In this mode, DMClaw IS the agency. The human(s) provide vision, sign clients, b
 In this mode, DMClaw is the acceleration layer. The agency's existing human structure — pods, departments, hierarchies — remains intact. DMClaw makes each layer faster.
 
 **How it works:**
+
 - The agency configures DMClaw to match their existing organizational structure — defining pods, departments, roles, approval chains, and client contexts.
 - DMClaw capabilities are deployed selectively — maybe Content and Analytics first, with SEO and Ads added later.
 - The autonomy dial is set conservatively: AI generates drafts, human specialists refine. AI produces analytics, human analysts add insights. AI creates ad variations, human PPC managers select and deploy.
@@ -281,6 +283,7 @@ The identity cascade is DMClaw's core differentiator. It ensures that the same A
 The top-level context that makes this agency's DMClaw instance unique. Configured once, inherited by everything.
 
 Contents:
+
 - Agency vision, positioning statement, and brand personality
 - Company-wide quality standards and minimum thresholds
 - Default SOPs for common workflows
@@ -298,6 +301,7 @@ Stored as: `AGENCY_SOUL.yaml` + supporting documents in the agency workspace.
 The client-specific context that shapes every piece of work for that brand.
 
 Contents:
+
 - Brand name, industry vertical, and market positioning
 - Brand voice guidelines (tone, style, vocabulary, do's and don'ts)
 - Compliance requirements specific to this client's industry
@@ -319,6 +323,7 @@ Stored as: `brands/{brand-slug}/BRAND_SOUL.yaml` + supporting documents in the b
 The time-bound context for specific initiatives within a brand.
 
 Contents:
+
 - Campaign name, objectives, and timeline
 - Target KPIs and success metrics
 - Budget allocation across capabilities (content budget, ad spend, etc.)
@@ -345,6 +350,7 @@ Agency SOPs (universal)
 Example: The Content capability (ContentForge) is asked to write a blog article for Brand X's Q2 product launch campaign.
 
 The ContentForge pipeline receives:
+
 - **Agency Soul:** Quality threshold is 85/100 minimum. All content must be original. Indian English spelling standards. Citations required for factual claims.
 - **Brand Soul (Brand X):** Pharma vertical. Conservative, authoritative tone. PubMed and WHO citations mandatory. No superlatives ("best", "most effective"). DCGI compliance required. Medical-legal review gate active. Specific terminology database loaded.
 - **Campaign Context (Q2 Launch):** Focus on efficacy data from Phase 3 trials. Target audience: healthcare professionals. Key message: "First-in-class mechanism of action." Avoid mentioning competitor drug Y by name.
@@ -352,6 +358,7 @@ The ContentForge pipeline receives:
 - **Task specifics:** 2000-word blog article on "Understanding [Drug Name]'s Mechanism of Action for HCPs."
 
 The same ContentForge pipeline, on the same day, writing for a real estate client:
+
 - **Agency Soul:** Same quality thresholds, same citation requirements, same spelling standards.
 - **Brand Soul (Brand Z):** Real estate vertical. Aggressive, aspirational tone. RERA registration number must appear on all content. Locality keywords are mandatory. Use Hindi-English code-mixing for certain markets.
 - **Campaign Context (Mumbai Launch):** Focus on proximity to metro line. Target audience: first-time homebuyers, 28-35 age group. Key message: "Your dream home, 10 minutes from [Station]."
@@ -441,6 +448,7 @@ DMClaw is organized as a stack of pluggable layers, each with clear responsibili
 **Forked from OpenClaw:** OpenClaw's channel adapter pattern, which abstracts each messaging platform into a standard interface (receive message, send message, handle media, manage sessions). We keep the adapter architecture and cherry-pick specific channel implementations.
 
 **Bundled Channels:**
+
 - **WhatsApp** (via Baileys) — Primary for Indian agency operations. Client communications, quick approvals, status notifications. Critical for the "approve on WhatsApp at midnight" workflow that many Indian agency clients use.
 - **Slack** (via Bolt) — Internal team communications, capability notifications, dashboard integrations. Primary for augmentation-mode agencies where internal teams coordinate through Slack.
 - **Email / Gmail** (via Gmail Pub/Sub) — Client communications, deliverable delivery, formal notifications. Inbound email triggers (client feedback, revision requests) automatically route to the right capability.
@@ -448,11 +456,13 @@ DMClaw is organized as a stack of pluggable layers, each with clear responsibili
 - **Web UI / WebChat** — The primary workspace interface. Dashboard, pipeline views, content editor, analytics. Served directly from the Gateway.
 
 **Extensible:**
+
 - **Client Portals** — Custom-built white-label interfaces where clients see campaign progress, approve deliverables, and provide feedback without knowing they're interacting with an AI system. These are custom channel adapters built per agency or as community plugins.
 - **Community Channels** — Any messaging platform can be added as a channel adapter following the standard interface. The community might build adapters for Microsoft Teams, Google Chat, or platform-specific channels relevant to certain markets.
 - **Custom Integrations** — Agencies can build their own channel adapters for proprietary internal tools, custom CRM surfaces, or niche communication platforms.
 
 **Channel adapter interface contract:**
+
 ```
 ChannelAdapter {
   connect(): Promise<void>
@@ -471,11 +481,13 @@ ChannelAdapter {
 **Forked from OpenClaw:** The Gateway WebSocket architecture — the single control plane for clients, tools, and events. This is the most mature part of OpenClaw and provides the communication backbone.
 
 **Key modifications from OpenClaw:**
+
 - **Multi-tenant session model:** OpenClaw sessions are single-user. DMClaw sessions are tenant-aware — every session belongs to an agency, a brand context, and optionally a campaign. Session routing respects brand isolation (Brand A's data never leaks to Brand B's context).
 - **Role-Based Access Control (RBAC):** OpenClaw has basic DM pairing. DMClaw needs granular RBAC — agency admin, pod lead, specialist, client viewer, external collaborator. Each role has different permissions on what they can see, approve, and modify.
 - **API surface expansion:** Beyond WebSocket, the Gateway exposes REST APIs for integration with external tools, webhook endpoints for event-driven workflows, and GraphQL for the Web UI.
 
 **Gateway responsibilities:**
+
 - Session creation, management, and routing
 - Authentication and authorization (RBAC)
 - WebSocket connection management
@@ -494,10 +506,11 @@ This layer is what makes DMClaw configurable from "zero structure" (solo founder
 **Configurable elements:**
 
 **Org Structure Definition:**
+
 ```yaml
 # Example: Mid-size agency with pods and departments
 org:
-  type: matrix  # flat | hierarchical | matrix
+  type: matrix # flat | hierarchical | matrix
   pods:
     - name: pharma-pod
       lead: user:neel
@@ -521,21 +534,22 @@ org:
 ```
 
 **Approval Chain Definitions:**
+
 ```yaml
 # Per-client approval workflows
 brands:
   clientx:
     approval_chains:
       content:
-        - step: ai_quality_gate  # automated
+        - step: ai_quality_gate # automated
           threshold: 85/100
-        - step: department_review  # human or AI based on autonomy
+        - step: department_review # human or AI based on autonomy
           reviewer: department:content:head
         - step: pod_review
           reviewer: pod:pharma-pod:lead
         - step: client_approval
           reviewer: external:clientx:marketing_manager
-        - step: client_legal  # pharma-specific
+        - step: client_legal # pharma-specific
           reviewer: external:clientx:medical_affairs
       social_post:
         - step: ai_quality_gate
@@ -546,27 +560,29 @@ brands:
 ```
 
 **Autonomy Levels:**
+
 ```yaml
 # Per-capability, per-client autonomy settings
 autonomy:
   defaults:
-    mode: draft_and_review  # full_auto | draft_and_review | assist_only
+    mode: draft_and_review # full_auto | draft_and_review | assist_only
   overrides:
     brand:clientx:
-      content: draft_and_review  # pharma = always human-reviewed
-      analytics: full_auto  # automated dashboards, no human needed
+      content: draft_and_review # pharma = always human-reviewed
+      analytics: full_auto # automated dashboards, no human needed
       seo_audit: full_auto
     brand:clientz:
-      content: full_auto  # less regulated, founder trusts the AI
-      ads: draft_and_review  # still wants to review ad spend decisions
+      content: full_auto # less regulated, founder trusts the AI
+      ads: draft_and_review # still wants to review ad spend decisions
 ```
 
 **KPI Hierarchy:**
+
 ```yaml
 # KPIs cascade and roll up
 kpis:
   company:
-    revenue_target: 50000000  # ₹5Cr annual
+    revenue_target: 50000000 # ₹5Cr annual
     profitability: 30%
     client_retention: 90%
   per_pod:
@@ -581,7 +597,7 @@ kpis:
       quality_score: 85/100
   per_campaign:
     inherits: per_brand
-    custom: true  # campaigns define their own KPIs
+    custom: true # campaigns define their own KPIs
 ```
 
 ### 8.4 Orchestration Engine
@@ -593,6 +609,7 @@ This is the most critical component and the one that is built NEW (not forked fr
 **Core functions:**
 
 **Task Decomposition:** When a high-level request comes in ("Create the Q2 content calendar for Brand X"), the orchestrator breaks it down into capability-level tasks:
+
 1. Pull Brand X context → SEO capability: keyword research for Q2 focus areas
 2. Strategy capability: map content themes to campaign objectives
 3. ContentForge: generate article briefs for each piece
@@ -604,6 +621,7 @@ This is the most critical component and the one that is built NEW (not forked fr
 **Quality Gate Enforcement:** After each capability completes, check the output against the quality gates defined for this brand/capability combination. If the gate fails, trigger feedback (send back to the capability with specific improvement instructions) or escalate to a human reviewer.
 
 **Priority Queue Management:** Multiple brands, multiple campaigns, multiple tasks — all competing for execution. The orchestrator maintains a priority queue based on:
+
 - Deadline urgency (SLA-driven)
 - Client tier (premium clients get priority)
 - Task dependencies (blocking tasks run first)
@@ -632,22 +650,23 @@ Both paradigms coexist. The orchestrator routes to the right paradigm based on t
 
 **Bundled Capabilities (ship with DMClaw):**
 
-| Capability | What It Does | Execution Pattern |
-|---|---|---|
-| **ContentForge** | End-to-end content production: research, fact-check, draft, validate, structure, SEO optimize, review, output. Supports articles, whitepapers, blog posts, FAQs, case studies, newsletters. | Pipeline (8-phase) |
-| **SEO** | Technical audits, keyword research, SERP analysis, on-page optimization, schema markup generation, ranking tracking, competitor SEO analysis. | Pipeline (multi-phase) + scheduled |
-| **Ads/PPC** | Campaign structure recommendations, ad copy generation, audience targeting suggestions, bid strategy analysis, performance reporting, A/B test design. | Pipeline + scheduled monitoring |
-| **Creative** | Design briefs, creative direction, visual concept descriptions, asset specifications. Integrates with generative AI for image creation and design systems for templated outputs. | Pipeline |
-| **Analytics** | Automated dashboards, performance analysis, trend detection, anomaly alerts, cross-channel attribution, ROI calculations. | Scheduled + on-demand |
-| **Reporting** | Client-facing reports (monthly, quarterly), internal performance reports, KPI dashboards, executive summaries. | Scheduled + on-demand |
-| **Client Comms** | Client email drafts, status updates, meeting agendas, presentation decks, QBR preparation. | Conversational + pipeline |
-| **Sales Support** | Proposal generation, pitch deck creation, competitive intelligence, lead research, outreach email drafts. | Pipeline + conversational |
-| **Strategy** | Campaign planning, competitive analysis, market research synthesis, strategic recommendations. Advisory capability that other capabilities consult. | Conversational |
-| **AEO** | AI Engine Optimization — ensuring brand visibility in AI-generated answers (ChatGPT, Gemini, Perplexity). Schema optimization, knowledge graph alignment, AI citation tracking. | Pipeline + scheduled |
+| Capability        | What It Does                                                                                                                                                                                | Execution Pattern                  |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| **ContentForge**  | End-to-end content production: research, fact-check, draft, validate, structure, SEO optimize, review, output. Supports articles, whitepapers, blog posts, FAQs, case studies, newsletters. | Pipeline (8-phase)                 |
+| **SEO**           | Technical audits, keyword research, SERP analysis, on-page optimization, schema markup generation, ranking tracking, competitor SEO analysis.                                               | Pipeline (multi-phase) + scheduled |
+| **Ads/PPC**       | Campaign structure recommendations, ad copy generation, audience targeting suggestions, bid strategy analysis, performance reporting, A/B test design.                                      | Pipeline + scheduled monitoring    |
+| **Creative**      | Design briefs, creative direction, visual concept descriptions, asset specifications. Integrates with generative AI for image creation and design systems for templated outputs.            | Pipeline                           |
+| **Analytics**     | Automated dashboards, performance analysis, trend detection, anomaly alerts, cross-channel attribution, ROI calculations.                                                                   | Scheduled + on-demand              |
+| **Reporting**     | Client-facing reports (monthly, quarterly), internal performance reports, KPI dashboards, executive summaries.                                                                              | Scheduled + on-demand              |
+| **Client Comms**  | Client email drafts, status updates, meeting agendas, presentation decks, QBR preparation.                                                                                                  | Conversational + pipeline          |
+| **Sales Support** | Proposal generation, pitch deck creation, competitive intelligence, lead research, outreach email drafts.                                                                                   | Pipeline + conversational          |
+| **Strategy**      | Campaign planning, competitive analysis, market research synthesis, strategic recommendations. Advisory capability that other capabilities consult.                                         | Conversational                     |
+| **AEO**           | AI Engine Optimization — ensuring brand visibility in AI-generated answers (ChatGPT, Gemini, Perplexity). Schema optimization, knowledge graph alignment, AI citation tracking.             | Pipeline + scheduled               |
 
 **Community Capabilities (DMClawHub):**
 
 Capabilities published by the community or third-party developers. Examples that would emerge:
+
 - **Pharma Compliance Agent** — pre-screens content against DCGI, FDA, and EMA guidelines. Published by a pharma-specialist agency and shared with the community.
 - **BFSI Compliance Agent** — checks content and ads against SEBI, RBI, and IRDAI advertising guidelines.
 - **Influencer Management** — identifies, evaluates, and manages influencer collaborations. Tracks ROI per influencer.
@@ -659,6 +678,7 @@ Capabilities published by the community or third-party developers. Examples that
 **Agency-Private Capabilities:**
 
 Capabilities built by an agency for their own use — proprietary workflows, custom SOPs, internal tools. These never leave the agency's instance. Examples:
+
 - A custom client onboarding workflow that matches the agency's specific process
 - A proprietary scoring model for evaluating content quality based on the agency's unique quality criteria
 - An internal knowledge base agent that answers team questions about agency processes and policies
@@ -702,6 +722,7 @@ Capability {
 **MCP (Model Context Protocol) as the primary integration standard.** MCP is already becoming the standard for LLM-to-tool communication. DMClaw adopts MCP natively — any MCP-compatible server can be connected as an integration.
 
 **Bundled Integrations:**
+
 - **Google Workspace** — Drive (document storage, brand vault hosting), Sheets (data inputs, reporting outputs), Docs (collaborative editing), Gmail (email communications)
 - **Google Ads** — Campaign data ingestion, performance metrics, optimization signals
 - **Meta Ads** — Facebook/Instagram ad data, audience insights
@@ -709,6 +730,7 @@ Capability {
 - **Google Search Console** — Search performance, indexing status, technical SEO data
 
 **Community / Third-Party Integrations:**
+
 - SEO tools: Ahrefs, SEMrush, Moz, Screaming Frog
 - Project management: Asana, Monday.com, ClickUp, Jira, Trello
 - Social media: Hootsuite, Buffer, Sprout Social
@@ -719,6 +741,7 @@ Capability {
 - Any MCP-compatible service
 
 **Integration Interface Contract:**
+
 ```
 Integration {
   id: string
@@ -749,45 +772,46 @@ The autonomy dial is a configurable parameter that controls how much independent
 
 ### 9.2 Autonomy Levels
 
-| Level | Name | What AI Does | What Human Does |
-|---|---|---|---|
-| 0 | **Assist Only** | Provides suggestions, research, data analysis. Never produces deliverables. | Makes all decisions, produces all deliverables. AI is a research assistant. |
-| 1 | **Draft & Review** | Produces complete drafts. Queues everything for human review before any action. | Reviews every AI output. Approves, modifies, or rejects. Nothing goes out without human sign-off. |
-| 2 | **Smart Draft** | Produces drafts. Routine/low-risk items are auto-approved. High-risk items queued for review. | Reviews only flagged items. Trust the AI for routine work, check the important stuff. |
-| 3 | **Supervised Auto** | Executes autonomously. Human gets post-hoc notifications with the ability to intervene. | Monitors dashboards. Intervenes when something looks off. Most work flows without human touch. |
-| 4 | **Full Auto** | Complete autonomy. Executes, publishes, optimizes without human involvement. Escalates only on system-defined exceptions. | Sets the strategy and checks results periodically. Trusts the system entirely for execution. |
+| Level | Name                | What AI Does                                                                                                              | What Human Does                                                                                   |
+| ----- | ------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| 0     | **Assist Only**     | Provides suggestions, research, data analysis. Never produces deliverables.                                               | Makes all decisions, produces all deliverables. AI is a research assistant.                       |
+| 1     | **Draft & Review**  | Produces complete drafts. Queues everything for human review before any action.                                           | Reviews every AI output. Approves, modifies, or rejects. Nothing goes out without human sign-off. |
+| 2     | **Smart Draft**     | Produces drafts. Routine/low-risk items are auto-approved. High-risk items queued for review.                             | Reviews only flagged items. Trust the AI for routine work, check the important stuff.             |
+| 3     | **Supervised Auto** | Executes autonomously. Human gets post-hoc notifications with the ability to intervene.                                   | Monitors dashboards. Intervenes when something looks off. Most work flows without human touch.    |
+| 4     | **Full Auto**       | Complete autonomy. Executes, publishes, optimizes without human involvement. Escalates only on system-defined exceptions. | Sets the strategy and checks results periodically. Trusts the system entirely for execution.      |
 
 ### 9.3 Configuration Matrix
 
 ```yaml
 autonomy:
-  brand:clientx:  # Pharma client
+  brand:clientx: # Pharma client
     content:
-      blog_articles: 1  # Always human-reviewed
-      social_posts: 2   # Routine posts auto-approved, campaign posts reviewed
-      internal_reports: 4  # Full auto
+      blog_articles: 1 # Always human-reviewed
+      social_posts: 2 # Routine posts auto-approved, campaign posts reviewed
+      internal_reports: 4 # Full auto
     seo:
-      technical_audit: 4  # Full auto
-      content_optimization: 2  # Smart draft
+      technical_audit: 4 # Full auto
+      content_optimization: 2 # Smart draft
     ads:
-      copy_generation: 1  # Always reviewed (regulated industry)
-      bid_optimization: 3  # Supervised auto
-      reporting: 4  # Full auto
+      copy_generation: 1 # Always reviewed (regulated industry)
+      bid_optimization: 3 # Supervised auto
+      reporting: 4 # Full auto
 
-  brand:clientz:  # Real estate client
+  brand:clientz: # Real estate client
     content:
-      blog_articles: 3  # Supervised auto
-      landing_pages: 2  # Smart draft (high conversion impact)
+      blog_articles: 3 # Supervised auto
+      landing_pages: 2 # Smart draft (high conversion impact)
     seo:
-      technical_audit: 4  # Full auto
+      technical_audit: 4 # Full auto
     ads:
-      copy_generation: 3  # Supervised auto
-      bid_optimization: 4  # Full auto
+      copy_generation: 3 # Supervised auto
+      bid_optimization: 4 # Full auto
 ```
 
 ### 9.4 Autonomy Level Selection Guidance
 
 For agencies unsure about settings, DMClaw provides smart defaults based on:
+
 - **Industry risk profile:** Pharma defaults to level 1-2 (high regulatory risk). Real estate defaults to level 2-3.
 - **Task impact:** Client-facing content defaults lower than internal reporting. Ad spend decisions default lower than keyword research.
 - **Agency maturity with the system:** New installations default to level 1-2 across the board, with guided prompts to increase as trust builds.
@@ -810,6 +834,7 @@ The most visible extensibility layer. New capabilities that add functional domai
 - **Private skills** are built by an agency for their own use and never leave their instance.
 
 Skills are discovered, installed, and managed through the CLI and Web UI:
+
 ```bash
 dmclaw skills search "pharma compliance"
 dmclaw skills install @community/pharma-compliance-agent
@@ -822,6 +847,7 @@ Skills are workspace-level: installed into `~/.dmclaw/workspace/skills/{skill-na
 **Type 2 — Operational Configuration**
 
 Every aspect of the operational layer is configurable without code changes:
+
 - Org structure (flat, hierarchical, matrix — or custom)
 - Role definitions and RBAC policies
 - Approval chain templates (reusable across brands)
@@ -834,6 +860,7 @@ Every aspect of the operational layer is configurable without code changes:
 **Type 3 — Channel & Integration Adapters**
 
 New communication channels and external tool integrations plug in through standardized interfaces:
+
 - Channel adapters follow the ChannelAdapter interface contract
 - Integration adapters follow the Integration interface contract (MCP-compatible)
 - Both can be bundled, community-published, or privately developed
@@ -847,6 +874,7 @@ dmclaw integrations configure ahrefs --api-key=...
 **Type 4 — Foundation Extensibility**
 
 Even the bottom layer is pluggable:
+
 - **Model providers:** Add new LLM providers beyond the bundled ones. An agency running self-hosted LLaMA adds it as a custom model provider.
 - **Vector stores:** Swap the default vector store for a custom one (Pinecone, Weaviate, self-hosted Qdrant).
 - **Storage backends:** Use local filesystem, S3, GCS, or custom storage for brand vaults and documents.
@@ -881,6 +909,7 @@ DMClaw provides an SDK and documentation for building extensions:
 Each brand has a dedicated knowledge vault — a structured repository of brand-specific information that capabilities draw from.
 
 **Contents:**
+
 - Brand guidelines (PDF, DOCX — processed into structured data)
 - Style guides (voice, tone, terminology)
 - Past approved content (used for voice learning and consistency checking)
@@ -891,6 +920,7 @@ Each brand has a dedicated knowledge vault — a structured repository of brand-
 - Approved imagery and brand assets metadata
 
 **Storage:** Google Drive folder (for agencies using Google Workspace) or local filesystem, organized per brand:
+
 ```
 ~/.dmclaw/workspace/brands/{brand-slug}/vault/
   brand-guidelines/
@@ -901,6 +931,7 @@ Each brand has a dedicated knowledge vault — a structured repository of brand-
 ```
 
 **Processing Pipeline:**
+
 1. Documents uploaded to the vault are processed through a document pipeline (extraction, chunking, embedding).
 2. A `brand-profile.json` cache is generated containing extracted voice guidelines, key terminology, citation rules, guardrails, and style patterns.
 3. On subsequent tasks for this brand, capabilities read the cache first. Source documents are re-processed only if modified (change detection via file hash).
@@ -931,7 +962,7 @@ data_sources:
     blocked_sources:
       - pattern: "*.blogspot.com"
       - pattern: "quora.com"
-    recency_requirement: 3_years  # Flag data older than 3 years
+    recency_requirement: 3_years # Flag data older than 3 years
 ```
 
 ### 11.3 RAG Architecture
@@ -985,6 +1016,7 @@ In traditional OpenClaw, mobile is a convenience — check your personal AI from
 ### 13.2 What We Fork from OpenClaw
 
 OpenClaw's iOS and Android node architecture provides:
+
 - **Device pairing** over the Gateway WebSocket — the phone connects to the same gateway as the desktop.
 - **Canvas surface** — can render dashboards and visual workspaces on mobile.
 - **Notification routing** — push notifications for pipeline events, approvals needed, client messages.
@@ -993,6 +1025,7 @@ OpenClaw's iOS and Android node architecture provides:
 ### 13.3 Mobile Experience Design
 
 **For agency teams:**
+
 - Pipeline overview: see all active tasks, their status, and what needs attention
 - Quick approvals: swipe to approve/reject content at quality gates, with the ability to add feedback
 - Client alerts: real-time notifications when a client sends a message or provides feedback
@@ -1000,6 +1033,7 @@ OpenClaw's iOS and Android node architecture provides:
 - Voice input: dictate feedback, instructions, or strategy thoughts that the system processes
 
 **For clients (via client portal app):**
+
 - Campaign dashboard: see what's being worked on, what's delivered, what's next
 - Approval interface: review and approve deliverables with simple gestures
 - Communication: message the agency team (routed through DMClaw's channel layer)
@@ -1021,6 +1055,7 @@ DMClaw operates with a clear tenant hierarchy:
 ### 14.2 Brand Isolation
 
 Brand isolation is enforced at multiple levels:
+
 - **Session isolation:** Each brand's work runs in its own session context. The orchestrator never mixes brand contexts in a single execution.
 - **Data isolation:** Brand vaults, memory, and campaign data are stored with brand-scoped keys. Database queries always include brand scope.
 - **Context isolation:** When assembling the identity cascade, only the relevant brand's context is loaded. No cross-brand context leakage.
@@ -1029,6 +1064,7 @@ Brand isolation is enforced at multiple levels:
 ### 14.3 Security Model
 
 **Authentication:**
+
 - Local auth (username/password) for self-hosted installations
 - OAuth/SSO for enterprise deployments
 - API key auth for programmatic access
@@ -1044,6 +1080,7 @@ Brand isolation is enforced at multiple levels:
 | Client | Own brand only | View campaign progress, approve deliverables, communicate |
 
 **Data Security:**
+
 - All data at rest encrypted (AES-256)
 - All communication encrypted in transit (TLS 1.3)
 - Brand vault documents encrypted per-brand
@@ -1051,6 +1088,7 @@ Brand isolation is enforced at multiple levels:
 - Audit logging for all data access and modifications
 
 **For on-premise deployments (large agencies with compliance requirements):**
+
 - Entire system runs on agency's infrastructure
 - No data leaves the agency's network
 - Agency controls all encryption keys
@@ -1062,22 +1100,22 @@ Brand isolation is enforced at multiple levels:
 
 ### 15.1 What We Fork
 
-| Component | Source | Modification Level |
-|---|---|---|
-| Gateway WebSocket core | `src/gateway/` | Moderate — add multi-tenancy, RBAC |
-| Session management | `src/sessions/` | Significant — brand-scoped sessions |
-| Channel adapters (WhatsApp, Slack, Telegram, Email) | `apps/channels/` | Minor — keep as-is, strip unused channels |
-| WebChat | `ui/webchat/` | Significant — rebuild as agency workspace |
-| Skills platform | `skills/` | Moderate — extend for DMClaw capability interface |
-| Browser control | `src/tools/browser/` | Minor — keep as-is for research capabilities |
-| Cron + webhooks | `src/automation/` | Minor — extend for campaign scheduling |
-| CLI surface | `src/cli/` | Moderate — DMClaw-specific commands |
-| macOS app | `apps/macos/` | Moderate — rebrand, agency-specific features |
-| iOS node | `apps/ios/` | Moderate — agency mobile experience |
-| Android node | `apps/android/` | Moderate — agency mobile experience |
-| Security / DM pairing | `src/security/` | Moderate — extend with RBAC |
-| Docker / deployment | `Dockerfile`, `docker-compose.yml` | Minor — add DMClaw-specific config |
-| SOUL/AGENTS templates | `.pi/`, `AGENTS.md` | Significant — replace with identity cascade |
+| Component                                           | Source                             | Modification Level                                |
+| --------------------------------------------------- | ---------------------------------- | ------------------------------------------------- |
+| Gateway WebSocket core                              | `src/gateway/`                     | Moderate — add multi-tenancy, RBAC                |
+| Session management                                  | `src/sessions/`                    | Significant — brand-scoped sessions               |
+| Channel adapters (WhatsApp, Slack, Telegram, Email) | `apps/channels/`                   | Minor — keep as-is, strip unused channels         |
+| WebChat                                             | `ui/webchat/`                      | Significant — rebuild as agency workspace         |
+| Skills platform                                     | `skills/`                          | Moderate — extend for DMClaw capability interface |
+| Browser control                                     | `src/tools/browser/`               | Minor — keep as-is for research capabilities      |
+| Cron + webhooks                                     | `src/automation/`                  | Minor — extend for campaign scheduling            |
+| CLI surface                                         | `src/cli/`                         | Moderate — DMClaw-specific commands               |
+| macOS app                                           | `apps/macos/`                      | Moderate — rebrand, agency-specific features      |
+| iOS node                                            | `apps/ios/`                        | Moderate — agency mobile experience               |
+| Android node                                        | `apps/android/`                    | Moderate — agency mobile experience               |
+| Security / DM pairing                               | `src/security/`                    | Moderate — extend with RBAC                       |
+| Docker / deployment                                 | `Dockerfile`, `docker-compose.yml` | Minor — add DMClaw-specific config                |
+| SOUL/AGENTS templates                               | `.pi/`, `AGENTS.md`                | Significant — replace with identity cascade       |
 
 ### 15.2 What We Strip
 
@@ -1089,19 +1127,19 @@ Brand isolation is enforced at multiple levels:
 
 ### 15.3 What We Build New
 
-| Component | Description |
-|---|---|
-| **Orchestration Engine** | Pipeline execution engine with quality gates, feedback loops, task decomposition, priority queue, context assembly. Core differentiator. |
-| **Identity Cascade System** | Agency Soul → Brand Soul → Campaign Context configuration, storage, validation, and context assembly. |
-| **Operational Configuration Layer** | Configurable org structure, approval chains, autonomy dial, KPI hierarchies. |
-| **Knowledge Infrastructure** | Brand Vaults, Data Source Vaults, document processing pipeline, per-brand RAG. |
-| **Memory System** | Cross-capability shared state, decision logging, performance tracking, agency learning. |
-| **Model Routing Layer** | Multi-LLM intelligent routing per task type, cost optimization, fallback chains. |
-| **Bundled Capabilities** | ContentForge, SEO, Ads, Creative, Analytics, Reporting, Client Comms, Sales Support, Strategy, AEO. Each built as a skill using the capability interface. |
-| **DMClawHub** | Skill registry, community publishing, discovery, installation management. |
-| **Agency Workspace UI** | Complete web application replacing OpenClaw's simple WebChat — dashboards, pipeline views, brand management, analytics, settings. |
-| **Client Portal** | White-label interface for agency clients to view progress, approve deliverables, communicate. |
-| **Agency Analytics** | Revenue tracking, profitability analysis, utilization metrics, quality trending. |
+| Component                           | Description                                                                                                                                               |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Orchestration Engine**            | Pipeline execution engine with quality gates, feedback loops, task decomposition, priority queue, context assembly. Core differentiator.                  |
+| **Identity Cascade System**         | Agency Soul → Brand Soul → Campaign Context configuration, storage, validation, and context assembly.                                                     |
+| **Operational Configuration Layer** | Configurable org structure, approval chains, autonomy dial, KPI hierarchies.                                                                              |
+| **Knowledge Infrastructure**        | Brand Vaults, Data Source Vaults, document processing pipeline, per-brand RAG.                                                                            |
+| **Memory System**                   | Cross-capability shared state, decision logging, performance tracking, agency learning.                                                                   |
+| **Model Routing Layer**             | Multi-LLM intelligent routing per task type, cost optimization, fallback chains.                                                                          |
+| **Bundled Capabilities**            | ContentForge, SEO, Ads, Creative, Analytics, Reporting, Client Comms, Sales Support, Strategy, AEO. Each built as a skill using the capability interface. |
+| **DMClawHub**                       | Skill registry, community publishing, discovery, installation management.                                                                                 |
+| **Agency Workspace UI**             | Complete web application replacing OpenClaw's simple WebChat — dashboards, pipeline views, brand management, analytics, settings.                         |
+| **Client Portal**                   | White-label interface for agency clients to view progress, approve deliverables, communicate.                                                             |
+| **Agency Analytics**                | Revenue tracking, profitability analysis, utilization metrics, quality trending.                                                                          |
 
 ### 15.4 Fork Maintenance Strategy
 
@@ -1159,6 +1197,7 @@ Agency
 **Objective:** Clean fork of OpenClaw, strip unnecessary components, establish DMClaw repo and development environment.
 
 **Tasks:**
+
 - Fork OpenClaw at latest stable release
 - Strip unused channels (IRC, Nostr, Twitch, Zalo, LINE, Matrix, Feishu, Tlon, Synology Chat, Mattermost, Nextcloud Talk, BlueBubbles)
 - Strip Voice Wake / Talk Mode
@@ -1174,6 +1213,7 @@ Agency
 **Objective:** Build the multi-tenancy model, identity cascade system, and operational configuration layer.
 
 **Tasks:**
+
 - Implement brand-scoped session model in the Gateway
 - Build Agency Soul configuration (YAML loading, validation, inheritance)
 - Build Brand Soul configuration (per-brand, YAML, inheritance from Agency Soul)
@@ -1190,6 +1230,7 @@ Agency
 **Objective:** Build the orchestration engine and port ContentForge as the first capability, proving the architecture end-to-end.
 
 **Tasks:**
+
 - Build the orchestration engine:
   - Task decomposition logic
   - Pipeline execution engine (sequential phases with quality gates)
@@ -1212,6 +1253,7 @@ Agency
 **Objective:** Build Brand Vaults, Data Source Vaults, RAG, and the cross-capability memory system.
 
 **Tasks:**
+
 - Build Brand Vault system (document upload, processing, chunking, embedding)
 - Build Data Source Vault (trusted source registry, per-brand configuration)
 - Implement per-brand RAG (vector indexing, retrieval, context injection)
@@ -1226,6 +1268,7 @@ Agency
 **Objective:** Build the remaining bundled capabilities, each proving a different orchestration pattern.
 
 **Tasks (parallel tracks):**
+
 - SEO capability (audit pipeline, keyword research, technical monitoring)
 - Ads/PPC capability (campaign analysis, copy generation, performance reporting)
 - Analytics capability (dashboard generation, trend detection, automated insights)
@@ -1242,6 +1285,7 @@ Agency
 **Objective:** Build the mobile experience, client-facing portal, and ecosystem infrastructure.
 
 **Tasks:**
+
 - Adapt iOS node for agency mobile experience (dashboards, quick approvals, notifications)
 - Adapt Android node similarly
 - Build client portal (white-label, per-brand, approval workflows, progress views)
@@ -1256,6 +1300,7 @@ Agency
 **Objective:** Enterprise features for large agency deployment.
 
 **Tasks:**
+
 - SSO integration (SAML, OIDC)
 - Advanced RBAC (custom role definitions, attribute-based access control)
 - On-premise deployment toolkit
@@ -1271,12 +1316,12 @@ Agency
 
 ### 18.1 Pricing Tiers
 
-| Tier | Target | Price (INR/month) | What's Included |
-|---|---|---|---|
-| **Starter** | Solo founders, freelancers | ₹5,000 - ₹15,000 | 3 brands, core capabilities, community skills, email support |
-| **Growth** | Small agencies (5-20 people) | ₹25,000 - ₹75,000 | 15 brands, all capabilities, integrations, priority support |
-| **Professional** | Mid-size agencies (20-80) | ₹1,00,000 - ₹3,00,000 | Unlimited brands, advanced RBAC, custom skills, client portals, dedicated support |
-| **Enterprise** | Large agencies (100+) | ₹5,00,000 - ₹10,00,000+ | On-premise option, SSO, SLA guarantees, custom integrations, white-label, enterprise support |
+| Tier             | Target                       | Price (INR/month)       | What's Included                                                                              |
+| ---------------- | ---------------------------- | ----------------------- | -------------------------------------------------------------------------------------------- |
+| **Starter**      | Solo founders, freelancers   | ₹5,000 - ₹15,000        | 3 brands, core capabilities, community skills, email support                                 |
+| **Growth**       | Small agencies (5-20 people) | ₹25,000 - ₹75,000       | 15 brands, all capabilities, integrations, priority support                                  |
+| **Professional** | Mid-size agencies (20-80)    | ₹1,00,000 - ₹3,00,000   | Unlimited brands, advanced RBAC, custom skills, client portals, dedicated support            |
+| **Enterprise**   | Large agencies (100+)        | ₹5,00,000 - ₹10,00,000+ | On-premise option, SSO, SLA guarantees, custom integrations, white-label, enterprise support |
 
 ### 18.2 Revenue Streams
 
@@ -1314,12 +1359,14 @@ Agency
 OpenClaw is TypeScript. ContentForge specs were Python/LangGraph. Resolution:
 
 **Option A (recommended): TypeScript-native with Python bridge for heavy ML tasks.**
+
 - Core system (Gateway, orchestrator, capabilities) stays TypeScript for consistency with the OpenClaw fork.
 - Heavy ML tasks (custom model inference, specialized NLP, advanced RAG pipelines) can call out to Python microservices when needed.
 - LLM API calls are HTTP-based and language-agnostic — no need for Python just to call Claude/GPT.
 - LangGraph-style pipeline logic is reimplemented in TypeScript (it's state machine logic, not Python-specific).
 
 **Option B: Python capabilities with TypeScript gateway.**
+
 - Gateway and orchestrator stay TypeScript (from OpenClaw).
 - Capabilities are implemented in Python, running as separate processes that the orchestrator communicates with via RPC.
 - Cleaner separation but adds deployment complexity (two runtimes).
@@ -1354,16 +1401,16 @@ Recommendation: Start with Option A. Add Python bridges only for specific capabi
 
 ## 21. Risks & Mitigations
 
-| Risk | Impact | Likelihood | Mitigation |
-|---|---|---|---|
-| **OpenClaw codebase too complex to fork cleanly** | High (delays Phase 0 significantly) | Medium | Invest extra time in Phase 0. If the fork is too entangled, build the Gateway from scratch using OpenClaw as reference architecture rather than codebase fork. |
-| **LLM costs make the product uneconomical at scale** | High (margin erosion) | Medium | Aggressive model routing (use cheapest adequate model per task). Prompt caching. BYOK option. Proprietary data capture for future fine-tuning to reduce API dependency. |
-| **Quality inconsistency across capabilities** | High (client trust erosion) | Medium | Rigorous quality gate calibration. Human-in-the-loop for early deployments. Performance monitoring with automatic threshold adjustment. |
-| **Adoption resistance from large agencies** | Medium (limits enterprise revenue) | High | Pilot-first approach. Measurable ROI within 30 days. Gradual capability expansion. Champion-led adoption (find one internal champion). |
-| **Community ecosystem doesn't develop** | Medium (limits differentiation) | Medium | Seed with 10-15 quality skills built internally. Incentivize early community developers with bounties or revenue sharing. Clear documentation and SDK. |
-| **Regulatory risk in pharma/BFSI content** | High (legal liability) | Low-Medium | Conservative autonomy defaults for regulated verticals. Mandatory human review gates. Clear disclaimers that AI-generated content requires professional review. Insurance considerations. |
-| **Data security breach / brand context leakage** | Critical | Low | Brand isolation at every layer. Encryption at rest and in transit. Regular security audits. Penetration testing. Bug bounty program. |
-| **Founder bandwidth (single founder building complex system)** | High (execution bottleneck) | High | Phase the build ruthlessly. Phase 0-2 deliver a usable product (content production for a few brands). Revenue from early adopters funds further development. Consider finding a technical co-founder or early developer hire for Phase 3+. |
+| Risk                                                           | Impact                              | Likelihood | Mitigation                                                                                                                                                                                                                                 |
+| -------------------------------------------------------------- | ----------------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **OpenClaw codebase too complex to fork cleanly**              | High (delays Phase 0 significantly) | Medium     | Invest extra time in Phase 0. If the fork is too entangled, build the Gateway from scratch using OpenClaw as reference architecture rather than codebase fork.                                                                             |
+| **LLM costs make the product uneconomical at scale**           | High (margin erosion)               | Medium     | Aggressive model routing (use cheapest adequate model per task). Prompt caching. BYOK option. Proprietary data capture for future fine-tuning to reduce API dependency.                                                                    |
+| **Quality inconsistency across capabilities**                  | High (client trust erosion)         | Medium     | Rigorous quality gate calibration. Human-in-the-loop for early deployments. Performance monitoring with automatic threshold adjustment.                                                                                                    |
+| **Adoption resistance from large agencies**                    | Medium (limits enterprise revenue)  | High       | Pilot-first approach. Measurable ROI within 30 days. Gradual capability expansion. Champion-led adoption (find one internal champion).                                                                                                     |
+| **Community ecosystem doesn't develop**                        | Medium (limits differentiation)     | Medium     | Seed with 10-15 quality skills built internally. Incentivize early community developers with bounties or revenue sharing. Clear documentation and SDK.                                                                                     |
+| **Regulatory risk in pharma/BFSI content**                     | High (legal liability)              | Low-Medium | Conservative autonomy defaults for regulated verticals. Mandatory human review gates. Clear disclaimers that AI-generated content requires professional review. Insurance considerations.                                                  |
+| **Data security breach / brand context leakage**               | Critical                            | Low        | Brand isolation at every layer. Encryption at rest and in transit. Regular security audits. Penetration testing. Bug bounty program.                                                                                                       |
+| **Founder bandwidth (single founder building complex system)** | High (execution bottleneck)         | High       | Phase the build ruthlessly. Phase 0-2 deliver a usable product (content production for a few brands). Revenue from early adopters funds further development. Consider finding a technical co-founder or early developer hire for Phase 3+. |
 
 ---
 
@@ -1385,6 +1432,7 @@ ContentForge is the first and most fully specified capability in DMClaw. It serv
 ### A.2 Quality Gates
 
 Between each phase, a quality gate evaluates the output:
+
 - **Gate 1 (after Research):** Minimum 5 citable sources, competitor analysis complete, clear content angle identified.
 - **Gate 2 (after Fact Check):** Zero flagged items, all URLs verified, unverified items explicitly marked.
 - **Gate 3 (after Draft):** Word count within 10% of target, brand voice score ≥ 80%, all sections complete.
@@ -1396,6 +1444,7 @@ Between each phase, a quality gate evaluates the output:
 ### A.3 Context Usage
 
 ContentForge receives the full identity cascade and uses it at every phase:
+
 - **Research:** Data Source Vault determines where to search. Brand Soul determines the content angle's compliance boundaries.
 - **Draft:** Brand Vault provides voice examples. Brand Soul provides tone, terminology, and guardrails. Campaign Context provides key messages and objectives.
 - **Domain Validation:** Brand Soul's industry classification triggers the right compliance checks.
@@ -1407,12 +1456,12 @@ ContentForge is documented separately in the ContentForge Implementation Specifi
 
 ## Document History
 
-| Version | Date | Author | Changes |
-|---|---|---|---|
-| 1.0 | 2026-03-17 | Indranil Banerjee | Initial comprehensive architecture specification |
+| Version | Date       | Author            | Changes                                          |
+| ------- | ---------- | ----------------- | ------------------------------------------------ |
+| 1.0     | 2026-03-17 | Indranil Banerjee | Initial comprehensive architecture specification |
 
 ---
 
-*This document is the foundational product architecture for DMClaw. It should be used as the starting point for detailed technical specifications, sprint planning, and build execution. For implementation-level detail on individual capabilities (starting with ContentForge), refer to the respective capability specification documents.*
+_This document is the foundational product architecture for DMClaw. It should be used as the starting point for detailed technical specifications, sprint planning, and build execution. For implementation-level detail on individual capabilities (starting with ContentForge), refer to the respective capability specification documents._
 
-*DMClaw is part of the NeelVerse ecosystem.*
+_DMClaw is part of the NeelVerse ecosystem._

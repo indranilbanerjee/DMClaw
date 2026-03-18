@@ -18,9 +18,7 @@ export type DiscordMessageEvent = import("./listeners.js").DiscordMessageEvent;
 
 type DiscordMessagePreflightSharedFields = {
   cfg: LoadedConfig;
-  discordConfig: NonNullable<
-    import("../../config/config.js").DMClawConfig["channels"]
-  >["discord"];
+  discordConfig: NonNullable<import("../../config/config.js").DMClawConfig["channels"]>["discord"];
   accountId: string;
   token: string;
   runtime: RuntimeEnv;

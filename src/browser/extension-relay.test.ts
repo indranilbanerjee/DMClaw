@@ -279,9 +279,7 @@ describe("chrome extension relay server", () => {
 
     expect(res.status).toBe(204);
     expect(res.headers.get("access-control-allow-origin")).toBe(origin);
-    expect(res.headers.get("access-control-allow-headers") ?? "").toContain(
-      "x-dmclaw-relay-token",
-    );
+    expect(res.headers.get("access-control-allow-headers") ?? "").toContain("x-dmclaw-relay-token");
   });
 
   it("rejects CORS preflight from non-extension origins", async () => {

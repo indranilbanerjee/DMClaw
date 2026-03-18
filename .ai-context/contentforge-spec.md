@@ -22,32 +22,33 @@ ContentForge is DMClaw's **first and reference capability** — an end-to-end co
 
 ### Phase Details
 
-| # | Phase | Agent | Input | Output | Key Context Used |
-|---|-------|-------|-------|--------|-----------------|
-| 1 | Research | Research Agent | Content brief + keywords | Research Brief (sources, competitor analysis, content angle) | Data Source Vault, Campaign Context (keywords) |
-| 2 | Fact Check | Fact Checker Agent | Research Brief | Verified Research Brief (confidence scores per claim) | External verification APIs |
-| 3 | Draft | Content Drafter Agent | Verified Research Brief | First Draft | Brand Vault (voice examples), Brand Soul (tone, guardrails), Campaign Context (key messages) |
-| 4 | Domain Validate | Domain Validator Agent | First Draft | Validated Draft (compliance annotations) | Brand Soul (industry classification triggers compliance rules) |
-| 5 | Structure | Content Structurer Agent | Validated Draft | Structured Draft | Readability targets from Brand Soul |
-| 6 | SEO Optimize | SEO Optimizer Agent | Structured Draft | SEO-Optimized Draft | Campaign Context (target keywords), Agency Soul (SEO standards) |
-| 7 | Review | Content Reviewer Agent | SEO-Optimized Draft | Quality Report (pass/fail with scores) | Brand Soul (quality threshold, default 85/100) |
-| 8 | Output | Output Manager Agent | Approved content | Formatted deliverable (Google Docs, DOCX, HTML) | Client delivery preferences |
+| #   | Phase           | Agent                    | Input                    | Output                                                       | Key Context Used                                                                             |
+| --- | --------------- | ------------------------ | ------------------------ | ------------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| 1   | Research        | Research Agent           | Content brief + keywords | Research Brief (sources, competitor analysis, content angle) | Data Source Vault, Campaign Context (keywords)                                               |
+| 2   | Fact Check      | Fact Checker Agent       | Research Brief           | Verified Research Brief (confidence scores per claim)        | External verification APIs                                                                   |
+| 3   | Draft           | Content Drafter Agent    | Verified Research Brief  | First Draft                                                  | Brand Vault (voice examples), Brand Soul (tone, guardrails), Campaign Context (key messages) |
+| 4   | Domain Validate | Domain Validator Agent   | First Draft              | Validated Draft (compliance annotations)                     | Brand Soul (industry classification triggers compliance rules)                               |
+| 5   | Structure       | Content Structurer Agent | Validated Draft          | Structured Draft                                             | Readability targets from Brand Soul                                                          |
+| 6   | SEO Optimize    | SEO Optimizer Agent      | Structured Draft         | SEO-Optimized Draft                                          | Campaign Context (target keywords), Agency Soul (SEO standards)                              |
+| 7   | Review          | Content Reviewer Agent   | SEO-Optimized Draft      | Quality Report (pass/fail with scores)                       | Brand Soul (quality threshold, default 85/100)                                               |
+| 8   | Output          | Output Manager Agent     | Approved content         | Formatted deliverable (Google Docs, DOCX, HTML)              | Client delivery preferences                                                                  |
 
 ### Quality Gates
 
-| Gate | After Phase | Pass Criteria |
-|------|-------------|---------------|
-| 1 | Research | Min 5 citable sources, competitor analysis complete, clear content angle identified |
-| 2 | Fact Check | Zero flagged items, all URLs verified, unverified items explicitly marked |
-| 3 | Draft | Word count within 10% of target, brand voice score >= 80%, all sections complete |
-| 4 | Domain Validate | All compliance requirements met for this brand's industry |
-| 5 | Structure | Readability score meets target, heading hierarchy valid, section balance within thresholds |
-| 6 | SEO Optimize | Primary keyword density in range, meta description complete, schema markup valid |
-| 7 | Review | Overall quality score >= brand threshold (default 85/100). Fail -> feedback loop to earlier phase |
+| Gate | After Phase     | Pass Criteria                                                                                     |
+| ---- | --------------- | ------------------------------------------------------------------------------------------------- |
+| 1    | Research        | Min 5 citable sources, competitor analysis complete, clear content angle identified               |
+| 2    | Fact Check      | Zero flagged items, all URLs verified, unverified items explicitly marked                         |
+| 3    | Draft           | Word count within 10% of target, brand voice score >= 80%, all sections complete                  |
+| 4    | Domain Validate | All compliance requirements met for this brand's industry                                         |
+| 5    | Structure       | Readability score meets target, heading hierarchy valid, section balance within thresholds        |
+| 6    | SEO Optimize    | Primary keyword density in range, meta description complete, schema markup valid                  |
+| 7    | Review          | Overall quality score >= brand threshold (default 85/100). Fail -> feedback loop to earlier phase |
 
 ### Failure Handling
 
 When a quality gate fails:
+
 1. The gate produces specific feedback (what failed, what score was, what score is needed)
 2. The orchestrator routes the feedback back to the appropriate earlier phase
 3. The phase re-executes with the feedback as additional context
@@ -57,6 +58,7 @@ When a quality gate fails:
 ## XState Machine Definition (Planned)
 
 The ContentForge pipeline will be modeled as an XState v5 machine:
+
 - **States:** `idle`, `researching`, `fact_checking`, `drafting`, `domain_validating`, `structuring`, `seo_optimizing`, `reviewing`, `outputting`, `completed`, `failed`, `escalated`
 - **Events:** `START`, `RESEARCH_COMPLETE`, `FACT_CHECK_COMPLETE`, `DRAFT_COMPLETE`, etc. + `QUALITY_GATE_PASSED`, `QUALITY_GATE_FAILED`, `ESCALATE`, `CANCEL`
 - **Guards:** Quality gate checks as guard conditions on transitions
@@ -65,6 +67,7 @@ The ContentForge pipeline will be modeled as an XState v5 machine:
 ## Implementation Dependencies
 
 ContentForge requires these components to exist first (built in Phase 1):
+
 - Identity Cascade (`@dmclaw/identity-cascade`) — for context assembly
 - Orchestration Engine (`@dmclaw/orchestrator`) — for pipeline execution and quality gate enforcement
 - Model Router (`@dmclaw/model-router`) — for LLM calls

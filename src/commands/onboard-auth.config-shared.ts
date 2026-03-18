@@ -40,10 +40,7 @@ export function applyOnboardAuthAgentModelsAndProviders(
   };
 }
 
-export function applyAgentDefaultModelPrimary(
-  cfg: DMClawConfig,
-  primary: string,
-): DMClawConfig {
+export function applyAgentDefaultModelPrimary(cfg: DMClawConfig, primary: string): DMClawConfig {
   const existingFallbacks = extractAgentDefaultModelFallbacks(cfg.agents?.defaults?.model);
   return {
     ...cfg,

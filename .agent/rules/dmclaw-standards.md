@@ -34,7 +34,7 @@ You are working on DMClaw, a vertical AI operating system for digital marketing.
 - **Pino** is the project logger. Never use `console.log`, `console.error`, or `console.warn` in production code. `console.*` is only acceptable in CLI scripts and one-off tools.
 - **Tenant-scoped logging.** Every log line in a multi-tenant context MUST include:
   ```typescript
-  logger.info({ agencyId, brandId, taskId }, 'Draft phase completed');
+  logger.info({ agencyId, brandId, taskId }, "Draft phase completed");
   ```
 - **Structured, not string-concatenated.** Pass objects to the logger, not template strings.
 - **Log levels matter.** `trace` for verbose debug, `debug` for development, `info` for normal operations, `warn` for recoverable issues, `error` for failures, `fatal` for unrecoverable crashes.

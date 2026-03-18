@@ -197,10 +197,7 @@ export function applyMoonshotProviderConfigCn(cfg: DMClawConfig): DMClawConfig {
   return applyMoonshotProviderConfigWithBaseUrl(cfg, MOONSHOT_CN_BASE_URL);
 }
 
-function applyMoonshotProviderConfigWithBaseUrl(
-  cfg: DMClawConfig,
-  baseUrl: string,
-): DMClawConfig {
+function applyMoonshotProviderConfigWithBaseUrl(cfg: DMClawConfig, baseUrl: string): DMClawConfig {
   const models = { ...cfg.agents?.defaults?.models };
   models[MOONSHOT_DEFAULT_MODEL_REF] = {
     ...models[MOONSHOT_DEFAULT_MODEL_REF],

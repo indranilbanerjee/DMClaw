@@ -138,9 +138,7 @@ export function collectReleasePackageMetadataErrors(pkg: PackageJson): string[] 
     );
   }
   if (pkg.bin?.dmclaw !== "dmclaw.mjs") {
-    errors.push(
-      `package.json bin.dmclaw must be "dmclaw.mjs"; found "${pkg.bin?.dmclaw ?? ""}".`,
-    );
+    errors.push(`package.json bin.dmclaw must be "dmclaw.mjs"; found "${pkg.bin?.dmclaw ?? ""}".`);
   }
   if (pkg.peerDependencies?.["node-llama-cpp"] !== "3.16.2") {
     errors.push(

@@ -5,13 +5,7 @@ import { applyCliProfileEnv, parseCliProfileArgs } from "./profile.js";
 
 describe("parseCliProfileArgs", () => {
   it("leaves gateway --dev for subcommands", () => {
-    const res = parseCliProfileArgs([
-      "node",
-      "dmclaw",
-      "gateway",
-      "--dev",
-      "--allow-unconfigured",
-    ]);
+    const res = parseCliProfileArgs(["node", "dmclaw", "gateway", "--dev", "--allow-unconfigured"]);
     if (!res.ok) {
       throw new Error(res.error);
     }
@@ -94,9 +88,7 @@ describe("applyCliProfileEnv", () => {
 
     const resolvedHome = path.resolve("/srv/dmclaw-home");
     expect(env.DMCLAW_STATE_DIR).toBe(path.join(resolvedHome, ".dmclaw-work"));
-    expect(env.DMCLAW_CONFIG_PATH).toBe(
-      path.join(resolvedHome, ".dmclaw-work", "dmclaw.json"),
-    );
+    expect(env.DMCLAW_CONFIG_PATH).toBe(path.join(resolvedHome, ".dmclaw-work", "dmclaw.json"));
   });
 });
 
@@ -155,9 +147,7 @@ describe("formatCliCommand", () => {
   });
 
   it("handles command with no args after dmclaw", () => {
-    expect(formatCliCommand("dmclaw", { DMCLAW_PROFILE: "test" })).toBe(
-      "dmclaw --profile test",
-    );
+    expect(formatCliCommand("dmclaw", { DMCLAW_PROFILE: "test" })).toBe("dmclaw --profile test");
   });
 
   it("handles pnpm wrapper", () => {

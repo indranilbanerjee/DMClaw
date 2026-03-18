@@ -1,23 +1,23 @@
 Folder Breakdown
 project-root/
 ??? .agent/
-?   ??? rules/
-?   ?   ??? int-standards.md      # Global coding guidelines and architectural constraints
-?   ?   ??? .agentignore      # Guide agents to skip the artifacts
-?   ?   ??? auto-log.md           # Rule instructing the agent to log all prompts
-?   ??? workflows/
-?       ??? code-review.md        # Reusable prompt template for standard code reviews
-?       ??? generate-tests.md     # Reusable prompt template for unit test creation
+? ??? rules/
+? ? ??? int-standards.md # Global coding guidelines and architectural constraints
+? ? ??? .agentignore # Guide agents to skip the artifacts
+? ? ??? auto-log.md # Rule instructing the agent to log all prompts
+? ??? workflows/
+? ??? code-review.md # Reusable prompt template for standard code reviews
+? ??? generate-tests.md # Reusable prompt template for unit test creation
 ??? .ai-context/
-?   ??? project_context.md        # High-level overview of the application and its goals
-?   ??? architecture.md           # System design, database schemas, and external integrations
-?   ??? BRD.md                    # Business Requirements Document / User Stories
-?   ??? test_cases.md             # Master list of test scenarios
-?   ??? prompt_history.md         # Auto-generated file where the agent logs session activity
-?   ??? prompts.md                # Optional file for quick, manual prompt referencing
-??? src/                          # Standard application source code
-??? tests/                        # Standard application unit test cases
-??? docs/                         # General project documentation
+? ??? project_context.md # High-level overview of the application and its goals
+? ??? architecture.md # System design, database schemas, and external integrations
+? ??? BRD.md # Business Requirements Document / User Stories
+? ??? test_cases.md # Master list of test scenarios
+? ??? prompt_history.md # Auto-generated file where the agent logs session activity
+? ??? prompts.md # Optional file for quick, manual prompt referencing
+??? src/ # Standard application source code
+??? tests/ # Standard application unit test cases
+??? docs/ # General project documentation
 ??? README.md
 ? .agent/ (The Control Plane): This directory dictates how the Antigravity agent behaves.
 ? rules/: Contains "Always On" instructions. Files here, like int-standards.md, enforce your global coding guidelines, security policies, and background tasks (like auto-logging) across the entire project.
@@ -28,51 +28,64 @@ project-root/
 ? src/ and tests/ (The Execution Layer): This maintains standard Node.js project hygiene.
 ? src/ contains your actual application code.
 ? tests/ isolates your Jest or Mocha unit tests. The agent will naturally understand to look here when you use the generate-tests.md workflow.
+
 1. The Global Standard Rule
-File: .agent/rules/int-standards.md 
-Purpose: Forces the agent to write Node.js code that aligns with INT's baseline quality and security expectations.
+   File: .agent/rules/int-standards.md
+   Purpose: Forces the agent to write Node.js code that aligns with INT's baseline quality and security expectations.
+
 # INT Node.js Engineering Standards
 
 You are assisting an engineering team at INT. Whenever you write, refactor, or suggest Node.js code, you must strictly adhere to the following rules:
 
 ## 1. Code Style and Structure
-* Use ES6+ syntax consistently. Prefer `const` and `let` over `var`.
-* Always use `async/await` for asynchronous operations. Do not use raw Promises (`.then().catch()`) or callbacks unless interacting with a legacy library that strictly requires it.
-* Keep functions small and modular. A single function should do one thing well.
-* Use descriptive variable and function names. Avoid single-letter variables except in standard loops (like `i`, `j`).
+
+- Use ES6+ syntax consistently. Prefer `const` and `let` over `var`.
+- Always use `async/await` for asynchronous operations. Do not use raw Promises (`.then().catch()`) or callbacks unless interacting with a legacy library that strictly requires it.
+- Keep functions small and modular. A single function should do one thing well.
+- Use descriptive variable and function names. Avoid single-letter variables except in standard loops (like `i`, `j`).
 
 ## 2. Error Handling
-* Wrap all asynchronous operations in `try/catch` blocks.
-* Never swallow errors. Always log the error details using the project's standard logger (e.g., Winston or Pino), not just `console.log`.
-* Return standard HTTP status codes and structured JSON error responses for API endpoints.
+
+- Wrap all asynchronous operations in `try/catch` blocks.
+- Never swallow errors. Always log the error details using the project's standard logger (e.g., Winston or Pino), not just `console.log`.
+- Return standard HTTP status codes and structured JSON error responses for API endpoints.
 
 ## 3. Security
-* Never hardcode sensitive information like API keys, database credentials, or secrets. Always read these from environment variables (`process.env`).
-* Validate and sanitize all incoming user payload data before processing it.
-* Avoid using standard `eval()` or executing arbitrary code.
+
+- Never hardcode sensitive information like API keys, database credentials, or secrets. Always read these from environment variables (`process.env`).
+- Validate and sanitize all incoming user payload data before processing it.
+- Avoid using standard `eval()` or executing arbitrary code.
 
 ## 4. Performance
-* Prevent event loop blocking. Offload heavy synchronous computations to worker threads or external services.
-* Ensure database queries are optimized and use indexing where appropriate.
+
+- Prevent event loop blocking. Offload heavy synchronous computations to worker threads or external services.
+- Ensure database queries are optimized and use indexing where appropriate.
 
 ##5.Guardrails
-* Never include comments indicating that code was generated by AI.
-* Never write default commit messages that gives hint of AI-Generated
-* Do not add any AI-specific configuration files (like .cursorrules or .copilotignore) outside of the .agent/ directory.
+
+- Never include comments indicating that code was generated by AI.
+- Never write default commit messages that gives hint of AI-Generated
+- Do not add any AI-specific configuration files (like .cursorrules or .copilotignore) outside of the .agent/ directory.
+
 2. The .agentignore
-File: .agent/rules/.agentignore
-Purpose: Instructs the agent to skip artifacts while scanning the workspace
+   File: .agent/rules/.agentignore
+   Purpose: Instructs the agent to skip artifacts while scanning the workspace
+
 # ==========================================
+
 # INT Node.js AI Agent Ignore File
+
 # ==========================================
 
 # 1. Heavy Dependencies (Massive token sinks)
+
 node_modules/
 package-lock.json
 yarn.lock
 pnpm-lock.yaml
 
 # 2. Build Artifacts & Caches (Compiled code is useless for AI context)
+
 dist/
 build/
 out/
@@ -82,156 +95,173 @@ coverage/
 .cache/
 
 # 3. Environment Variables & Secrets (Security boundaries)
+
 .env
-.env.*
-*.pem
-*.key
+.env.\*
+_.pem
+_.key
 credentials.json
 secrets/
 
 # 4. Logs & Local Databases (Noise that confuses the AI)
+
 logs/
-*.log
-npm-debug.log*
-*.sqlite
-*.db
+_.log
+npm-debug.log_
+_.sqlite
+_.db
 
 # 5. Media & Static Assets (Unreadable binary data)
+
 public/assets/
 images/
-*.svg
-*.png
-*.jpg
-*.mp4
-*.ico
+_.svg
+_.png
+_.jpg
+_.mp4
+\*.ico
 
 # 6. AI Audit Trail (Prevents recursive reading)
+
 .ai-context/prompt_history.md
 
-
 3. The Auto-Logging Rule
-File: .agent/rules/auto-log.md 
-Purpose: Instructs the agent to maintain an audit trail of its actions in the background.
+   File: .agent/rules/auto-log.md
+   Purpose: Instructs the agent to maintain an audit trail of its actions in the background.
+
 # Session Logging Requirement
 
-You must maintain a log of our interactions to ensure an accurate audit trail of code changes and architectural decisions. 
+You must maintain a log of our interactions to ensure an accurate audit trail of code changes and architectural decisions.
 
 After you successfully complete any task, code generation, or significant analysis, you must append a summary to the `.ai-context/prompt_history.md` file located in the .ai-context directory.
 
 The format for your appended log entry must be exactly as follows:
 
-### [YYYY-MM-DD HH:MM] 
+### [YYYY-MM-DD HH:MM]
+
 **User Request:** (Summarize my original prompt in one sentence)
 **Agent Action:** (Briefly describe what you did, the files you modified, or the solution you provided)
 
-
 4. The Code Review Workflow
-File: .agent/workflows/code-review.md 
-Purpose: A template developers can trigger (e.g., by typing /code-review) to get a standardized, thorough review of a specific file or commit.
+   File: .agent/workflows/code-review.md
+   Purpose: A template developers can trigger (e.g., by typing /code-review) to get a standardized, thorough review of a specific file or commit.
+
 # Node.js Code Review Workflow
 
 Please act as a Senior Node.js Technical Lead and review the provided code. Do not rewrite the entire file immediately. Instead, analyze the code and provide constructive feedback categorized under the following headers:
 
 ## 1. Security Vulnerabilities
+
 Identify any risks such as SQL injection, Cross-Site Scripting (XSS), insecure direct object references, or exposed secrets.
 
 ## 2. Performance Bottlenecks
+
 Highlight any code that might block the Node.js event loop, cause memory leaks, or result in inefficient database queries (like N+1 problems).
 
 ## 3. Reliability & Error Handling
+
 Check if the code properly handles edge cases, network failures, and unexpected null/undefined values. Ensure all async functions have proper `try/catch` coverage.
 
 ## 4. Maintainability
+
 Point out overly complex functions, tight coupling, or violations of the DRY (Don't Repeat Yourself) principle. Suggest better naming conventions if applicable.
 
 After providing your analysis, offer specific, isolated code snippets showing how to fix the most critical issues you found.
 
 5. The Test Generation Workflow
-File: .agent/workflows/generate-tests.md 
-Purpose: Automates the creation of standard Jest/Mocha unit tests to ensure high coverage without the manual overhead.
+   File: .agent/workflows/generate-tests.md
+   Purpose: Automates the creation of standard Jest/Mocha unit tests to ensure high coverage without the manual overhead.
+
 # Unit Test Generation Workflow
 
 Please generate unit tests for the provided Node.js code. You must adhere to the following testing standards:
 
-* **Framework:** Assume we are using Jest as our primary testing framework.
-* **Coverage:** Write tests covering the "happy path", expected failure scenarios, and edge cases.
-* **Mocking:** Mock all external dependencies, including database calls, third-party API requests, and file system operations using Jest's mocking utilities.
-* **Assertions:** Write clear and descriptive assertions. Ensure that the error messages actually test the specific error thrown, not just a generic failure.
-* **Structure:** Group related tests using `describe` blocks and use `it` blocks for individual test cases. Follow the Arrange-Act-Assert pattern.
+- **Framework:** Assume we are using Jest as our primary testing framework.
+- **Coverage:** Write tests covering the "happy path", expected failure scenarios, and edge cases.
+- **Mocking:** Mock all external dependencies, including database calls, third-party API requests, and file system operations using Jest's mocking utilities.
+- **Assertions:** Write clear and descriptive assertions. Ensure that the error messages actually test the specific error thrown, not just a generic failure.
+- **Structure:** Group related tests using `describe` blocks and use `it` blocks for individual test cases. Follow the Arrange-Act-Assert pattern.
 
 Output the complete test file code so it can be copied directly into the project.
 
 6. The Project Context
-File: .ai-context/project_context.md 
-Purpose: Enforce the context to the agent to maintain the baseline project requirements and expectations.
+   File: .ai-context/project_context.md
+   Purpose: Enforce the context to the agent to maintain the baseline project requirements and expectations.
+
 # Project Context
 
 ## Project Name
+
 Enterprise Embedded Insurance Platform
 
 ## Business Objective
+
 Provide configurable insurance products across multiple regions.
 
 ## Architecture
+
 - Frontend: React
 - Backend: Node.js microservices
 - Data: PostgreSQL + Redis
 - Messaging: Event-driven architecture
 
 ## Key Stakeholders
+
 - Insurers
 - Distribution partners
 - Policy holders
 
 ## Key Integrations
+
 - Payment gateway
 - Identity verification
 - Regulatory reporting
 
 Importances of this Folder Structure
+
 1. Context is Bound to the Workspace, Not the Model
-In IDE, your rules, workflows, and business requirements are simply Markdown files sitting in your local file system. When you switch the active model in the Agent panel (for example, switching from Gemini 3.1 Pro to Claude Sonnet 4.6 or GPT-OSS), the new model automatically ingests the current state of your workspace. It reads the exact same int-standards.md and project_context.md files as the previous model.
+   In IDE, your rules, workflows, and business requirements are simply Markdown files sitting in your local file system. When you switch the active model in the Agent panel (for example, switching from Gemini 3.1 Pro to Claude Sonnet 4.6 or GPT-OSS), the new model automatically ingests the current state of your workspace. It reads the exact same int-standards.md and project_context.md files as the previous model.
 2. Seamless Handoffs
-Because the context is file-based, you can use different models for what they are best at without losing your baseline instructions:
-? You could use Claude for deep architectural planning and writing the initial test cases.
-? You could immediately switch to Gemini 3.1 Pro for rapid, fast-mode code generation.
-? Both models will inherently know to log their actions in ai-context/prompt_history.md and avoid adding AI signatures to the code, because those rules are "Always On" for the workspace.
+   Because the context is file-based, you can use different models for what they are best at without losing your baseline instructions:
+   ? You could use Claude for deep architectural planning and writing the initial test cases.
+   ? You could immediately switch to Gemini 3.1 Pro for rapid, fast-mode code generation.
+   ? Both models will inherently know to log their actions in ai-context/prompt_history.md and avoid adding AI signatures to the code, because those rules are "Always On" for the workspace.
 3. The Only Caveat: Model "Personality"
-While you do not need to change the setup, keep in mind that different models interpret instructions slightly differently.
-? A rule like "Keep functions small" might result in 10-line functions from one model and 20-line functions from another.
-? If you find a new model is ignoring a specific standard, you usually just need to make the wording in your .agent/rules/int-standards.md file slightly more explicit, rather than creating a separate rule file for each model.
-Sanitization Strategy
-While the team's use of AI is completely transparent internally, in certain cases, it needs to be invisible to the client, you need a strategy that separates both the files and the metadata (like commit timestamps and automatic messages) before they reach the client's environment. Hence, you have to take a Sanitized Mirror Strategy.
+   While you do not need to change the setup, keep in mind that different models interpret instructions slightly differently.
+   ? A rule like "Keep functions small" might result in 10-line functions from one model and 20-line functions from another.
+   ? If you find a new model is ignoring a specific standard, you usually just need to make the wording in your .agent/rules/int-standards.md file slightly more explicit, rather than creating a separate rule file for each model.
+   Sanitization Strategy
+   While the team's use of AI is completely transparent internally, in certain cases, it needs to be invisible to the client, you need a strategy that separates both the files and the metadata (like commit timestamps and automatic messages) before they reach the client's environment. Hence, you have to take a Sanitized Mirror Strategy.
 
 Here is the technical approach to implement this across:
-1. The Dual-Repository Architecture (The Sanitized Mirror)
-Do not have your developers push directly to the client's repository. One accidental git push of the prompt_history.md file will expose the entire AI workflow.
-? Internal Repo (INT Hosted): This is where your team collaborates. It contains everything, including the .agent/ and .ai-context/ directories. Your team can freely commit their AI prompts, workflow files, and agent logs here.
-? Client Repo (Client Hosted): This is the official deliverable repository. It contains only src/, tests/, docs/, and README.md.
-? The Bridge (CI/CD Pipeline): You set up a CI/CD pipeline on your Internal Repo. When a Pull Request is merged into your internal main branch, the pipeline triggers. The pipeline copies the codebase, strictly deletes the .agent/ and .ai-context/ folders, and force-pushes a clean commit to the Client Repo.
-2. Commit History Hygiene (Masking the Metadata)
-AI tools can generate 1,000 lines of complex code in five seconds. If the client reviews the Git history and sees massive, complex commits happening minutes apart, it raises immediate red flags.
-? Enforce Squash and Merge: All feature branches must be squashed into a single commit before merging to the main branch. This consolidates the rapid, fragmented commits generated by AI tools into one logical, human-paced block of work.
-? Ban Agent Signatures: Some AI tools automatically append suffixes like "Generated by Copilot" or "Antigravity auto-commit" to the commit message. You must configure your IDEs and agents to disable this.
-? Humanize the Timestamps: If you are copying commits directly to the client repo, ensure the CI/CD pipeline rewrites the commit author to the developer's name and standardizes the commit time, rather than passing through machine-generated timestamps.
-Guidelines for AI Token Optimization
-AI models in the IDE charge tokens for everything they read and everything they write. Inefficient prompting eats through our quotas, triggers rate limits, and slows down the agent's response time. Follow these rules to optimize your usage.
-1. Don't Boil the Ocean (Control Your Context)
-? The most common mistake is letting the agent read the entire workspace to solve a localized problem.
-? Only tag the specific files or folders needed for your current task using @filename.
-? Maintain a strict .gitignore and .agentignore file so the AI does not waste tokens scanning build artifacts, node_modules, or heavy log files.
-2. Flush the Chat History Frequently
-? When you chat with the agent, every new message you send also re-sends the entire previous conversation history back to the model.
-? If a thread gets too long, you are burning thousands of tokens just on background context.
-? Rule of thumb: Start a completely new chat session when you move to a new feature, a different bug, or a separate logical component.
-3. Match the Model to the Task
-? Stop using the most expensive, heaviest models for basic tasks.
-? If you need to write regex, format a JSON file, write standard boilerplate, or fix a simple linting error, use a faster, smaller model (like Gemini Flash or Claude Haiku).
-? Reserve the heavy models (like Gemini Pro or Claude Sonnet) strictly for complex logic, architecture design, and deep debugging.
-4. Break Down Large Requests
-? If you prompt the agent to "build the entire payment integration," it will consume a massive amount of tokens, planning, making assumptions, and generating huge blocks of code. If it hallucinates or gets the architecture wrong, you have to burn all those tokens again to fix it.
-? Take an iterative approach. Ask it to generate the data model first. Review it. Then ask it to generate the validation logic. Review it. Then the API routes.
-5. Rely on the Workflows and Rules
-? Do not type out standard instructions manually. If you find yourself repeatedly telling the AI to "use ES6, add error handling, and write a Jest test," you are wasting your time and creating inconsistent token usage.
-? Use the predefined .agent/workflows/ and .agent/rules/ we set up. Triggering /code-review is much more token-efficient than writing a custom prompt every time.
 
+1. The Dual-Repository Architecture (The Sanitized Mirror)
+   Do not have your developers push directly to the client's repository. One accidental git push of the prompt_history.md file will expose the entire AI workflow.
+   ? Internal Repo (INT Hosted): This is where your team collaborates. It contains everything, including the .agent/ and .ai-context/ directories. Your team can freely commit their AI prompts, workflow files, and agent logs here.
+   ? Client Repo (Client Hosted): This is the official deliverable repository. It contains only src/, tests/, docs/, and README.md.
+   ? The Bridge (CI/CD Pipeline): You set up a CI/CD pipeline on your Internal Repo. When a Pull Request is merged into your internal main branch, the pipeline triggers. The pipeline copies the codebase, strictly deletes the .agent/ and .ai-context/ folders, and force-pushes a clean commit to the Client Repo.
+2. Commit History Hygiene (Masking the Metadata)
+   AI tools can generate 1,000 lines of complex code in five seconds. If the client reviews the Git history and sees massive, complex commits happening minutes apart, it raises immediate red flags.
+   ? Enforce Squash and Merge: All feature branches must be squashed into a single commit before merging to the main branch. This consolidates the rapid, fragmented commits generated by AI tools into one logical, human-paced block of work.
+   ? Ban Agent Signatures: Some AI tools automatically append suffixes like "Generated by Copilot" or "Antigravity auto-commit" to the commit message. You must configure your IDEs and agents to disable this.
+   ? Humanize the Timestamps: If you are copying commits directly to the client repo, ensure the CI/CD pipeline rewrites the commit author to the developer's name and standardizes the commit time, rather than passing through machine-generated timestamps.
+   Guidelines for AI Token Optimization
+   AI models in the IDE charge tokens for everything they read and everything they write. Inefficient prompting eats through our quotas, triggers rate limits, and slows down the agent's response time. Follow these rules to optimize your usage.
+3. Don't Boil the Ocean (Control Your Context)
+   ? The most common mistake is letting the agent read the entire workspace to solve a localized problem.
+   ? Only tag the specific files or folders needed for your current task using @filename.
+   ? Maintain a strict .gitignore and .agentignore file so the AI does not waste tokens scanning build artifacts, node_modules, or heavy log files.
+4. Flush the Chat History Frequently
+   ? When you chat with the agent, every new message you send also re-sends the entire previous conversation history back to the model.
+   ? If a thread gets too long, you are burning thousands of tokens just on background context.
+   ? Rule of thumb: Start a completely new chat session when you move to a new feature, a different bug, or a separate logical component.
+5. Match the Model to the Task
+   ? Stop using the most expensive, heaviest models for basic tasks.
+   ? If you need to write regex, format a JSON file, write standard boilerplate, or fix a simple linting error, use a faster, smaller model (like Gemini Flash or Claude Haiku).
+   ? Reserve the heavy models (like Gemini Pro or Claude Sonnet) strictly for complex logic, architecture design, and deep debugging.
+6. Break Down Large Requests
+   ? If you prompt the agent to "build the entire payment integration," it will consume a massive amount of tokens, planning, making assumptions, and generating huge blocks of code. If it hallucinates or gets the architecture wrong, you have to burn all those tokens again to fix it.
+   ? Take an iterative approach. Ask it to generate the data model first. Review it. Then ask it to generate the validation logic. Review it. Then the API routes.
+7. Rely on the Workflows and Rules
+   ? Do not type out standard instructions manually. If you find yourself repeatedly telling the AI to "use ES6, add error handling, and write a Jest test," you are wasting your time and creating inconsistent token usage.
+   ? Use the predefined .agent/workflows/ and .agent/rules/ we set up. Triggering /code-review is much more token-efficient than writing a custom prompt every time.

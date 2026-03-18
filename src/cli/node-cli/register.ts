@@ -26,10 +26,7 @@ export function registerNodeCli(program: Command) {
       "after",
       () =>
         `\n${theme.heading("Examples:")}\n${formatHelpExamples([
-          [
-            "dmclaw node run --host 127.0.0.1 --port 18789",
-            "Run the node host in the foreground.",
-          ],
+          ["dmclaw node run --host 127.0.0.1 --port 18789", "Run the node host in the foreground."],
           ["dmclaw node status", "Check node host service status."],
           ["dmclaw node install", "Install the node host service."],
           ["dmclaw node restart", "Restart the installed node host service."],

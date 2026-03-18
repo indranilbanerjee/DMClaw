@@ -88,9 +88,7 @@ export async function noteMacLaunchctlGatewayEnvOverrides(
     (deps?.noteFn ?? note)(lines.join("\n"), "Gateway (macOS)");
   }
 
-  const tokenEntries = [
-    ["DMCLAW_GATEWAY_TOKEN", await getenv("DMCLAW_GATEWAY_TOKEN")],
-  ] as const;
+  const tokenEntries = [["DMCLAW_GATEWAY_TOKEN", await getenv("DMCLAW_GATEWAY_TOKEN")]] as const;
   const passwordEntries = [
     ["DMCLAW_GATEWAY_PASSWORD", await getenv("DMCLAW_GATEWAY_PASSWORD")],
   ] as const;

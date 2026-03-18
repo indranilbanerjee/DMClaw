@@ -126,9 +126,7 @@ describe("warning filter", () => {
         { type: "Warning", code: "DMCLAW_VISIBLE_OVERRIDE" },
       );
       await flushWarnings();
-      expect(
-        seenWarnings.find((warning) => warning.code === "DMCLAW_TEST_WARNING"),
-      ).toBeDefined();
+      expect(seenWarnings.find((warning) => warning.code === "DMCLAW_TEST_WARNING")).toBeDefined();
       expect(
         seenWarnings.find(
           (warning) =>

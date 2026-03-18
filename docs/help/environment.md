@@ -103,16 +103,16 @@ Both resolve from process env at activation time. SecretRef details are document
 
 ## Path-related env vars
 
-| Variable               | Purpose                                                                                                                                                                          |
-| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Variable             | Purpose                                                                                                                                                                      |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `DMCLAW_HOME`        | Override the home directory used for all internal path resolution (`~/.dmclaw/`, agent dirs, sessions, credentials). Useful when running DMClaw as a dedicated service user. |
-| `DMCLAW_STATE_DIR`   | Override the state directory (default `~/.dmclaw`).                                                                                                                            |
+| `DMCLAW_STATE_DIR`   | Override the state directory (default `~/.dmclaw`).                                                                                                                          |
 | `DMCLAW_CONFIG_PATH` | Override the config file path (default `~/.dmclaw/dmclaw.json`).                                                                                                             |
 
 ## Logging
 
-| Variable             | Purpose                                                                                                                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Variable           | Purpose                                                                                                                                                                                      |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `DMCLAW_LOG_LEVEL` | Override log level for both file and console (e.g. `debug`, `trace`). Takes precedence over `logging.level` and `logging.consoleLevel` in config. Invalid values are ignored with a warning. |
 
 ### `DMCLAW_HOME`

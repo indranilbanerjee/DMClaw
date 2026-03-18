@@ -25,9 +25,7 @@ export function getBearerToken(req: IncomingMessage): string | undefined {
 
 export function resolveAgentIdFromHeader(req: IncomingMessage): string | undefined {
   const raw =
-    getHeader(req, "x-dmclaw-agent-id")?.trim() ||
-    getHeader(req, "x-dmclaw-agent")?.trim() ||
-    "";
+    getHeader(req, "x-dmclaw-agent-id")?.trim() || getHeader(req, "x-dmclaw-agent")?.trim() || "";
   if (!raw) {
     return undefined;
   }

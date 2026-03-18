@@ -67,9 +67,7 @@ function cloneStatWithDev<T extends { dev: number | bigint }>(stat: T, dev: numb
 }
 
 beforeAll(async () => {
-  fixtureRoot = await fs.mkdtemp(
-    path.join(resolvePreferredDMClawTmpDir(), "dmclaw-media-test-"),
-  );
+  fixtureRoot = await fs.mkdtemp(path.join(resolvePreferredDMClawTmpDir(), "dmclaw-media-test-"));
   largeJpegBuffer = await sharp({
     create: {
       width: 400,

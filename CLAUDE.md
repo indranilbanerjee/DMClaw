@@ -48,7 +48,7 @@ You're working inside the **WAT framework** (Workflows, Agents, Tools). This arc
 
 **What:** Vertical AI operating system for digital marketing agencies. Forked from OpenClaw.
 
-**Current Phase:** Phase 0 — Fork & Foundation
+**Current Phase:** Phase 0 Complete (v0.0.1-fork) — Phase 1 next (Identity Cascade + Operational Config + RBAC)
 
 **Full context:** Read `AGENTS.md` for complete architecture, tech stack, coding standards, and guardrails.
 

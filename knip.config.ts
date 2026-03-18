@@ -73,8 +73,6 @@ const config = {
     "src/telegram/draft-chunking.ts",
     "extensions/msteams/src/conversation-store-memory.ts",
     "extensions/msteams/src/polls-store-memory.ts",
-    "extensions/voice-call/src/providers/index.ts",
-    "extensions/voice-call/src/providers/tts-openai.ts",
   ],
   workspaces: {
     ".": {

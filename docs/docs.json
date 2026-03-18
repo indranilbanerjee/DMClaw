@@ -112,14 +112,6 @@
       "destination": "/providers/qianfan"
     },
     {
-      "source": "/mattermost",
-      "destination": "/channels/mattermost"
-    },
-    {
-      "source": "/line",
-      "destination": "/channels/line"
-    },
-    {
       "source": "/glm",
       "destination": "/providers/glm"
     },
@@ -144,16 +136,8 @@
       "destination": "/channels/telegram"
     },
     {
-      "source": "/providers/imessage",
-      "destination": "/channels/imessage"
-    },
-    {
       "source": "/providers/location",
       "destination": "/channels/location"
-    },
-    {
-      "source": "/providers/mattermost",
-      "destination": "/channels/mattermost"
     },
     {
       "source": "/providers/msteams",
@@ -903,27 +887,12 @@
               {
                 "group": "Messaging platforms",
                 "pages": [
-                  "channels/bluebubbles",
                   "channels/discord",
-                  "channels/feishu",
                   "channels/googlechat",
-                  "channels/imessage",
-                  "channels/irc",
-                  "channels/line",
-                  "channels/matrix",
-                  "channels/mattermost",
                   "channels/msteams",
-                  "channels/nextcloud-talk",
-                  "channels/nostr",
-                  "channels/signal",
-                  "channels/synology-chat",
                   "channels/slack",
                   "channels/telegram",
-                  "channels/tlon",
-                  "channels/twitch",
-                  "channels/whatsapp",
-                  "channels/zalo",
-                  "channels/zalouser"
+                  "channels/whatsapp"
                 ]
               },
               {
@@ -1043,14 +1012,7 @@
               },
               {
                 "group": "Extensions",
-                "pages": [
-                  "plugins/community",
-                  "plugins/voice-call",
-                  "plugins/zalouser",
-                  "plugins/manifest",
-                  "plugins/agent-tools",
-                  "prose"
-                ]
+                "pages": ["plugins/community", "plugins/manifest", "plugins/agent-tools", "prose"]
               },
               {
                 "group": "Automation",
@@ -1503,26 +1465,13 @@
               {
                 "group": "消息平台",
                 "pages": [
-                  "zh-CN/channels/bluebubbles",
                   "zh-CN/channels/discord",
-                  "zh-CN/channels/feishu",
                   "zh-CN/channels/grammy",
                   "zh-CN/channels/googlechat",
-                  "zh-CN/channels/imessage",
-                  "zh-CN/channels/line",
-                  "zh-CN/channels/matrix",
-                  "zh-CN/channels/mattermost",
                   "zh-CN/channels/msteams",
-                  "zh-CN/channels/nextcloud-talk",
-                  "zh-CN/channels/nostr",
-                  "zh-CN/channels/signal",
                   "zh-CN/channels/slack",
                   "zh-CN/channels/telegram",
-                  "zh-CN/channels/tlon",
-                  "zh-CN/channels/twitch",
-                  "zh-CN/channels/whatsapp",
-                  "zh-CN/channels/zalo",
-                  "zh-CN/channels/zalouser"
+                  "zh-CN/channels/whatsapp"
                 ]
               },
               {
@@ -1639,13 +1588,7 @@
               },
               {
                 "group": "扩展",
-                "pages": [
-                  "zh-CN/plugins/voice-call",
-                  "zh-CN/plugins/zalouser",
-                  "zh-CN/plugins/manifest",
-                  "zh-CN/plugins/agent-tools",
-                  "zh-CN/prose"
-                ]
+                "pages": ["zh-CN/plugins/manifest", "zh-CN/plugins/agent-tools", "zh-CN/prose"]
               },
               {
                 "group": "自动化",

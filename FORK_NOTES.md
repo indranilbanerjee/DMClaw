@@ -7,6 +7,7 @@ No merge compatibility with upstream. OpenClaw provides the gateway infrastructu
 ## What Was Kept
 
 ### Gateway Core
+
 - WebSocket control plane (`src/gateway/`)
 - Session management (`src/sessions/`)
 - Authentication and RBAC (`src/security/`)
@@ -16,6 +17,7 @@ No merge compatibility with upstream. OpenClaw provides the gateway infrastructu
 - Plugin system (`src/plugins/`)
 
 ### Channel Adapters (extensions/)
+
 - `whatsapp` — Baileys (WhatsApp Web)
 - `slack` — Bolt (Slack)
 - `telegram` — grammy (Telegram)
@@ -24,6 +26,7 @@ No merge compatibility with upstream. OpenClaw provides the gateway infrastructu
 - `googlechat` — Evaluate for Google Workspace agencies
 
 ### Infrastructure Extensions
+
 - `acpx`, `copilot-proxy`, `device-pair`, `diagnostics-otel`, `diffs`
 - `google-gemini-cli-auth`, `llm-task`, `lobster`
 - `memory-core`, `memory-lancedb`
@@ -32,6 +35,7 @@ No merge compatibility with upstream. OpenClaw provides the gateway infrastructu
 - `thread-ownership`, `vllm`
 
 ### Skills (skills/)
+
 - `blogwatcher`, `canvas`, `clawhub`, `coding-agent`, `discord`
 - `gemini`, `gifgrep`, `github`, `goplaces`, `healthcheck`
 - `himalaya`, `mcporter`, `model-usage`, `nano-pdf`, `node-connect`
@@ -40,6 +44,7 @@ No merge compatibility with upstream. OpenClaw provides the gateway infrastructu
 - `trello`, `video-frames`, `wacli`, `xurl`
 
 ### Other
+
 - Admin UI (Lit 3, `ui/`)
 - Mobile apps (iOS, Android, macOS — `apps/`)
 - Docker configuration
@@ -49,12 +54,15 @@ No merge compatibility with upstream. OpenClaw provides the gateway infrastructu
 ## What Was Stripped
 
 ### Channel Extensions (17 removed)
+
 `irc`, `nostr`, `twitch`, `zalo`, `zalouser`, `line`, `matrix`, `feishu`, `tlon`, `synology-chat`, `mattermost`, `nextcloud-talk`, `bluebubbles`, `imessage`, `voice-call`, `signal`, `talk-voice`
 
 ### Skills (26 removed)
+
 `1password`, `apple-notes`, `apple-reminders`, `bear-notes`, `blucli`, `bluebubbles`, `camsnap`, `eightctl`, `gh-issues`, `gog`, `imsg`, `obsidian`, `openhue`, `oracle`, `ordercli`, `peekaboo`, `songsee`, `sonoscli`, `spotify-player`, `things-mac`, `tmux`, `weather`, `openai-whisper` (local), `sherpa-onnx-tts`, `voice-call`, `nano-banana-pro`
 
 ### Other
+
 - Swabble experimental directory
 - Voice Wake / Talk Mode references
 - Consumer-focused personal assistant identity (`.pi/` rebranded)

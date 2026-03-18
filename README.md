@@ -34,18 +34,18 @@ Foundation           PostgreSQL + pgvector · Redis + BullMQ · Pino · OpenTele
 
 ## Tech Stack
 
-| Component | Choice |
-|---|---|
-| Runtime | Node.js >= 22, TypeScript strict |
-| Monorepo | pnpm workspaces |
-| ORM | Drizzle ORM (pgvector support) |
-| State Machine | XState v5 (pipeline actors) |
-| LLM SDK | Vercel AI SDK v6 (multi-provider) |
-| Testing | Vitest |
-| Event Bus | Typed EventEmitter + Redis Pub/Sub + BullMQ |
-| Logging | Pino (structured JSON) |
-| Tracing | OpenTelemetry |
-| Metrics | Prometheus |
+| Component     | Choice                                      |
+| ------------- | ------------------------------------------- |
+| Runtime       | Node.js >= 22, TypeScript strict            |
+| Monorepo      | pnpm workspaces                             |
+| ORM           | Drizzle ORM (pgvector support)              |
+| State Machine | XState v5 (pipeline actors)                 |
+| LLM SDK       | Vercel AI SDK v6 (multi-provider)           |
+| Testing       | Vitest                                      |
+| Event Bus     | Typed EventEmitter + Redis Pub/Sub + BullMQ |
+| Logging       | Pino (structured JSON)                      |
+| Tracing       | OpenTelemetry                               |
+| Metrics       | Prometheus                                  |
 
 ## Quick Start
 

@@ -302,8 +302,8 @@ describe("uploadStickerDiscord", () => {
     await uploadStickerDiscord(
       {
         guildId: "g1",
-        name: "openclaw_wave",
-        description: "OpenClaw waving",
+        name: "dmclaw_wave",
+        description: "DMClaw waving",
         tags: "👋",
         mediaUrl: "file:///tmp/wave.png",
       },
@@ -313,8 +313,8 @@ describe("uploadStickerDiscord", () => {
       Routes.guildStickers("g1"),
       expect.objectContaining({
         body: {
-          name: "openclaw_wave",
-          description: "OpenClaw waving",
+          name: "dmclaw_wave",
+          description: "DMClaw waving",
           tags: "👋",
           files: [
             expect.objectContaining({

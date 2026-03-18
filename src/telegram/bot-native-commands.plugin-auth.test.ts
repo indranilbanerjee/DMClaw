@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
-import type { OpenClawConfig } from "../config/config.js";
+import type { DMClawConfig } from "../config/config.js";
 import type { TelegramAccountConfig } from "../config/types.js";
 import {
   createNativeCommandsHarness,
@@ -39,7 +39,7 @@ describe("registerTelegramNativeCommands (plugin auth)", () => {
     getPluginCommandSpecsMock.mockReturnValue(specs);
 
     const { handlers, setMyCommands, log } = createNativeCommandsHarness({
-      cfg: {} as OpenClawConfig,
+      cfg: {} as DMClawConfig,
       telegramCfg: {} as TelegramAccountConfig,
       nativeEnabled: false,
     });
@@ -65,7 +65,7 @@ describe("registerTelegramNativeCommands (plugin auth)", () => {
     executePluginCommandMock.mockResolvedValue({ text: "ok" });
 
     const { handlers, bot } = createNativeCommandsHarness({
-      cfg: {} as OpenClawConfig,
+      cfg: {} as DMClawConfig,
       telegramCfg: {} as TelegramAccountConfig,
       allowFrom: ["999"],
       nativeEnabled: false,

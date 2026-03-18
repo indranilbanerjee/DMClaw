@@ -1,5 +1,5 @@
 import Foundation
-import OpenClawKit
+import DMClawKit
 
 struct TalkModeGatewayConfigState {
     let activeProvider: String

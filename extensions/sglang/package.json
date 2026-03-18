@@ -1,10 +1,10 @@
 {
-  "name": "@openclaw/sglang-provider",
+  "name": "@dmclaw/sglang-provider",
   "version": "2026.3.13",
   "private": true,
-  "description": "OpenClaw SGLang provider plugin",
+  "description": "DMClaw SGLang provider plugin",
   "type": "module",
-  "openclaw": {
+  "dmclaw": {
     "extensions": [
       "./index.ts"
     ]

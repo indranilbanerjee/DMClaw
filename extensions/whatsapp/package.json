@@ -1,10 +1,10 @@
 {
-  "name": "@openclaw/whatsapp",
+  "name": "@dmclaw/whatsapp",
   "version": "2026.3.13",
   "private": true,
-  "description": "OpenClaw WhatsApp channel plugin",
+  "description": "DMClaw WhatsApp channel plugin",
   "type": "module",
-  "openclaw": {
+  "dmclaw": {
     "extensions": [
       "./index.ts"
     ]

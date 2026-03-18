@@ -1,10 +1,10 @@
 {
-  "name": "@openclaw/slack",
+  "name": "@dmclaw/slack",
   "version": "2026.3.13",
   "private": true,
-  "description": "OpenClaw Slack channel plugin",
+  "description": "DMClaw Slack channel plugin",
   "type": "module",
-  "openclaw": {
+  "dmclaw": {
     "extensions": [
       "./index.ts"
     ]

@@ -4,17 +4,17 @@
 
 #include "Config/Version.xcconfig"
 
-OPENCLAW_CODE_SIGN_STYLE = Manual
-OPENCLAW_DEVELOPMENT_TEAM = Y5PE65HELJ
+DMCLAW_CODE_SIGN_STYLE = Manual
+DMCLAW_DEVELOPMENT_TEAM = Y5PE65HELJ
 
-OPENCLAW_APP_BUNDLE_ID = ai.openclaw.client
-OPENCLAW_SHARE_BUNDLE_ID = ai.openclaw.client.share
-OPENCLAW_WATCH_APP_BUNDLE_ID = ai.openclaw.client.watchkitapp
-OPENCLAW_WATCH_EXTENSION_BUNDLE_ID = ai.openclaw.client.watchkitapp.extension
-OPENCLAW_ACTIVITY_WIDGET_BUNDLE_ID = ai.openclaw.client.activitywidget
+DMCLAW_APP_BUNDLE_ID = ai.dmclaw.client
+DMCLAW_SHARE_BUNDLE_ID = ai.dmclaw.client.share
+DMCLAW_WATCH_APP_BUNDLE_ID = ai.dmclaw.client.watchkitapp
+DMCLAW_WATCH_EXTENSION_BUNDLE_ID = ai.dmclaw.client.watchkitapp.extension
+DMCLAW_ACTIVITY_WIDGET_BUNDLE_ID = ai.dmclaw.client.activitywidget
 
-OPENCLAW_APP_PROFILE = ai.openclaw.client Development
-OPENCLAW_SHARE_PROFILE = ai.openclaw.client.share Development
+DMCLAW_APP_PROFILE = ai.dmclaw.client Development
+DMCLAW_SHARE_PROFILE = ai.dmclaw.client.share Development
 
 // Keep local includes after defaults: xcconfig is evaluated top-to-bottom,
 // so later assignments in local files override the defaults above.

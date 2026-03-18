@@ -3,33 +3,33 @@ set -euo pipefail
 
 cd /repo
 
-export OPENCLAW_STATE_DIR="/tmp/openclaw-test"
-export OPENCLAW_CONFIG_PATH="${OPENCLAW_STATE_DIR}/openclaw.json"
+export DMCLAW_STATE_DIR="/tmp/dmclaw-test"
+export DMCLAW_CONFIG_PATH="${DMCLAW_STATE_DIR}/dmclaw.json"
 
 echo "==> Build"
 pnpm build
 
 echo "==> Seed state"
-mkdir -p "${OPENCLAW_STATE_DIR}/credentials"
-mkdir -p "${OPENCLAW_STATE_DIR}/agents/main/sessions"
-echo '{}' >"${OPENCLAW_CONFIG_PATH}"
-echo 'creds' >"${OPENCLAW_STATE_DIR}/credentials/marker.txt"
-echo 'session' >"${OPENCLAW_STATE_DIR}/agents/main/sessions/sessions.json"
+mkdir -p "${DMCLAW_STATE_DIR}/credentials"
+mkdir -p "${DMCLAW_STATE_DIR}/agents/main/sessions"
+echo '{}' >"${DMCLAW_CONFIG_PATH}"
+echo 'creds' >"${DMCLAW_STATE_DIR}/credentials/marker.txt"
+echo 'session' >"${DMCLAW_STATE_DIR}/agents/main/sessions/sessions.json"
 
 echo "==> Reset (config+creds+sessions)"
-pnpm openclaw reset --scope config+creds+sessions --yes --non-interactive
+pnpm dmclaw reset --scope config+creds+sessions --yes --non-interactive
 
-test ! -f "${OPENCLAW_CONFIG_PATH}"
-test ! -d "${OPENCLAW_STATE_DIR}/credentials"
-test ! -d "${OPENCLAW_STATE_DIR}/agents/main/sessions"
+test ! -f "${DMCLAW_CONFIG_PATH}"
+test ! -d "${DMCLAW_STATE_DIR}/credentials"
+test ! -d "${DMCLAW_STATE_DIR}/agents/main/sessions"
 
 echo "==> Recreate minimal config"
-mkdir -p "${OPENCLAW_STATE_DIR}/credentials"
-echo '{}' >"${OPENCLAW_CONFIG_PATH}"
+mkdir -p "${DMCLAW_STATE_DIR}/credentials"
+echo '{}' >"${DMCLAW_CONFIG_PATH}"
 
 echo "==> Uninstall (state only)"
-pnpm openclaw uninstall --state --yes --non-interactive
+pnpm dmclaw uninstall --state --yes --non-interactive
 
-test ! -d "${OPENCLAW_STATE_DIR}"
+test ! -d "${DMCLAW_STATE_DIR}"
 
 echo "OK"

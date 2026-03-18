@@ -1,7 +1,7 @@
-import type { OpenClawConfig } from "../config/config.js";
+import type { DMClawConfig } from "../config/config.js";
 
 export function resolveChannelAccountConfigBasePath(params: {
-  cfg: OpenClawConfig;
+  cfg: DMClawConfig;
   channelKey: string;
   accountId: string;
 }): string {

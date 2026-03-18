@@ -1,6 +1,6 @@
-import OpenClawKit
+import DMClawKit
 import Testing
-@testable import OpenClaw
+@testable import DMClaw
 
 @Suite struct IOSGatewayChatTransportTests {
     @Test func requestsFailFastWhenGatewayNotConnected() async {

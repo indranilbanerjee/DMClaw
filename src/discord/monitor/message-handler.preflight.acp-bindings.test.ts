@@ -70,7 +70,7 @@ function createBasePreflightParams(overrides?: Record<string, unknown>) {
       cfg: DEFAULT_PREFLIGHT_CFG,
       discordConfig: {
         allowBots: true,
-      } as NonNullable<import("../../config/config.js").OpenClawConfig["channels"]>["discord"],
+      } as NonNullable<import("../../config/config.js").DMClawConfig["channels"]>["discord"],
       data: createGuildEvent({
         channelId: CHANNEL_ID,
         guildId: GUILD_ID,
@@ -82,7 +82,7 @@ function createBasePreflightParams(overrides?: Record<string, unknown>) {
     }),
     discordConfig: {
       allowBots: true,
-    } as NonNullable<import("../../config/config.js").OpenClawConfig["channels"]>["discord"],
+    } as NonNullable<import("../../config/config.js").DMClawConfig["channels"]>["discord"],
     ...overrides,
   } satisfies Parameters<typeof preflightDiscordMessage>[0];
 }

@@ -1,1 +1,1 @@
-OpenClaw - iOS Client
+DMClaw - iOS Client

@@ -1,4 +1,4 @@
-import { loadConfig, type OpenClawConfig } from "../config/config.js";
+import { loadConfig, type DMClawConfig } from "../config/config.js";
 import { listEnabledDiscordAccounts } from "../discord/accounts.js";
 import { isDiscordExecApprovalClientEnabled } from "../discord/exec-approvals.js";
 import { listEnabledTelegramAccounts } from "../telegram/accounts.js";
@@ -28,7 +28,7 @@ function labelForChannel(channel?: string): string {
 export function resolveExecApprovalInitiatingSurfaceState(params: {
   channel?: string | null;
   accountId?: string | null;
-  cfg?: OpenClawConfig;
+  cfg?: DMClawConfig;
 }): ExecApprovalInitiatingSurfaceState {
   const channel = normalizeMessageChannel(params.channel);
   const channelLabel = labelForChannel(channel);
@@ -74,7 +74,7 @@ function hasExecApprovalDmRoute(
   return false;
 }
 
-export function hasConfiguredExecApprovalDmRoute(cfg: OpenClawConfig): boolean {
+export function hasConfiguredExecApprovalDmRoute(cfg: DMClawConfig): boolean {
   return (
     hasExecApprovalDmRoute(listEnabledDiscordAccounts(cfg)) ||
     hasExecApprovalDmRoute(listEnabledTelegramAccounts(cfg))

@@ -14,11 +14,11 @@ describe("shared/assistant-identity-values", () => {
   });
 
   it("truncates overlong trimmed values at the exact limit", () => {
-    expect(coerceIdentityValue("  DMClaw Assistant  ", 8)).toBe("DMClaw");
+    expect(coerceIdentityValue("  DMClaw Assistant  ", 6)).toBe("DMClaw");
   });
 
   it("returns an empty string when truncating to a zero-length limit", () => {
     expect(coerceIdentityValue("  DMClaw  ", 0)).toBe("");
-    expect(coerceIdentityValue("  DMClaw  ", -1)).toBe("OpenCla");
+    expect(coerceIdentityValue("  DMClaw  ", -1)).toBe("DMCla");
   });
 });

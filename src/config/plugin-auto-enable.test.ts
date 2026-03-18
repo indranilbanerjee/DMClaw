@@ -399,7 +399,8 @@ describe("applyPluginAutoEnable", () => {
   });
 
   describe("preferOver channel prioritization", () => {
-    it("prefers bluebubbles: skips imessage auto-configure when both are configured", () => {
+    // Skipped: bluebubbles and imessage extensions were stripped in DMClaw fork
+    it.skip("prefers bluebubbles: skips imessage auto-configure when both are configured", () => {
       const result = applyWithBluebubblesImessageConfig();
 
       expect(result.config.plugins?.entries?.bluebubbles?.enabled).toBe(true);

@@ -1,93 +1,53 @@
 # DMClaw
 
-**Vertical AI operating system for digital marketing.**
+**An early-stage architecture and fork foundation for agent-native marketing operations.**
 
-DMClaw compresses the capabilities of a 50-200 person digital marketing agency into an intelligent system that solo founders, small teams, and large agencies can deploy. It handles content production, SEO, advertising, analytics, creative, client communications, and strategy through AI-powered capabilities coordinated by an orchestration engine.
+DMClaw asks a systems question: what would a marketing organization look like if AI capabilities were organized around context, authority, memory, and accountable approval—not a collection of disconnected agents pretending to be departments?
 
-## Status
+## Status: foundation, not a finished product
 
-**Phase 0 — Fork & Foundation** (v0.0.1-fork)
+DMClaw is currently at **Phase 0**. The repository contains a one-way fork of [OpenClaw](https://github.com/openclaw/openclaw) v2026.3.13-1, a reduced and rebranded gateway foundation, and public design work for the marketing-specific system.
 
-DMClaw is forked from [OpenClaw](https://github.com/openclaw/openclaw) (MIT, 320k+ stars). The gateway, channel adapters, WebSocket control plane, and admin UI come from OpenClaw. Everything above the gateway — orchestration engine, identity cascade, capabilities, knowledge infrastructure, memory system, model router — is built new.
+The vertical layers described below—identity cascade, operational configuration, orchestration, knowledge infrastructure, marketing capabilities, memory, and model routing—are **proposed architecture**. They are not yet implemented as a production-ready marketing operating system. See [FORK_NOTES.md](FORK_NOTES.md) for the exact inherited/build-new boundary.
 
-## Architecture
+## The design model
 
-```
-Channel Layer        WhatsApp · Slack · Telegram · Discord · Web UI
-Gateway Core         Sessions · Auth · RBAC · WebSocket · Event Bus
-Operational Config   YAML-defined org structure · approval chains · autonomy levels
-Orchestration Engine Task decomposition · capability routing · quality gates
-Capability Layer     ContentForge · SEO · Ads · Creative · Analytics · Reporting
-Integration Layer    MCP connectors: Google Workspace · Ad Platforms · SEO Tools
-Knowledge Infra      Brand Vaults · Data Source Vaults · RAG per brand
-Memory System        Campaign history · decision logs · agency learning
-Model Router         Multi-LLM: Claude · GPT · Gemini · LLaMA/Ollama
-Foundation           PostgreSQL + pgvector · Redis + BullMQ · Pino · OpenTelemetry
-```
+- **Identity cascade:** agency context → brand context → campaign context, with explicit inheritance and overrides.
+- **Autonomy dial:** authority set per capability, client, and task type instead of one unsafe global mode.
+- **Capabilities, not simulated departments:** composable content, SEO, paid media, creative, analytics, reporting, and strategy workflows behind common contracts.
+- **Quality gates:** defined pass/fail criteria and feedback routes between workflow stages.
+- **Knowledge and memory:** brand knowledge, trusted sources, decisions, campaign history, and organizational learning treated as infrastructure.
+- **Human accountability:** consequential outputs remain reviewable, attributable, and governed by explicit approval rules.
 
-## Key Concepts
+## What exists today
 
-- **Identity Cascade:** Agency Soul → Brand Soul → Campaign Context (YAML configs, lower overrides higher)
-- **Autonomy Dial:** 0-4 levels per-capability, per-client, per-task-type
-- **Capabilities:** Pluggable skills that implement a standard interface (pipeline, conversational, scheduled, or hybrid execution)
-- **Quality Gates:** Every pipeline phase has pass/fail criteria; failure routes back with feedback
+The fork foundation retains selected OpenClaw infrastructure:
 
-## Tech Stack
+- gateway, sessions, authentication/RBAC, event and agent runtime foundations;
+- selected messaging-channel adapters and plugin infrastructure;
+- admin UI, build tooling, Docker setup, tests, and security policy;
+- a reduced set of upstream extensions and skills.
 
-| Component     | Choice                                      |
-| ------------- | ------------------------------------------- |
-| Runtime       | Node.js >= 22, TypeScript strict            |
-| Monorepo      | pnpm workspaces                             |
-| ORM           | Drizzle ORM (pgvector support)              |
-| State Machine | XState v5 (pipeline actors)                 |
-| LLM SDK       | Vercel AI SDK v6 (multi-provider)           |
-| Testing       | Vitest                                      |
-| Event Bus     | Typed EventEmitter + Redis Pub/Sub + BullMQ |
-| Logging       | Pino (structured JSON)                      |
-| Tracing       | OpenTelemetry                               |
-| Metrics       | Prometheus                                  |
+DMClaw-specific work currently lives primarily in the architecture, requirements, fork-boundary, and engineering documents. The next meaningful milestone is implementing the identity and operational-context layer against this foundation.
 
-## Quick Start
+## Repository map
 
-```bash
-# Prerequisites: Node.js >= 22, pnpm, Docker (for PostgreSQL + Redis)
+- [Product architecture](DMClaw-Product-Architecture.md) — proposed layers, design decisions, risks, and build sequence.
+- [Fork notes](FORK_NOTES.md) — what was kept, removed, and explicitly left to build.
+- [Architecture context](.ai-context/architecture.md) — interfaces and technical decisions.
+- [Engineering standards](.agent/rules/dmclaw-standards.md) — rules for future implementation work.
+- [Security policy](SECURITY.md) — supported versions and private vulnerability reporting.
 
-# Clone and install
-git clone https://github.com/indranilbanerjee/DMClaw.git
-cd DMClaw
-cp .env.example .env  # Fill in your LLM API keys
-pnpm install
-pnpm build
+## Contributing
 
-# Start gateway
-pnpm dev
-```
+DMClaw is not seeking broad feature expansion while its vertical foundation is still being established. Focused corrections to documentation, security, build reliability, and the stated fork boundary are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Project Structure
+## About the builder
 
-```
-src/              Gateway core (sessions, auth, channels, agents)
-extensions/       Channel adapters (WhatsApp, Slack, Telegram, etc.)
-skills/           Pluggable skills
-ui/               Admin UI (Lit 3)
-apps/             Mobile apps (iOS, Android, macOS)
-packages/         Workspace packages
-docs/             Documentation
-.ai-context/      Architecture docs and specs
-.agent/           Engineering rules and workflow templates
-```
+**[Indranil “Neel” Banerjee](https://indranil.in)** is a builder and systems thinker with roots in information security and a second act across growth marketing, enterprise digital operations, and AI transformation. DMClaw is one public exploration within a broader interest in trustworthy AI execution and agent-native organizational infrastructure.
 
-## Documentation
-
-- [Architecture](/.ai-context/architecture.md) — System layers, interfaces, tech decisions
-- [Engineering Standards](/.agent/rules/dmclaw-standards.md) — Coding rules and patterns
-- [ContentForge Spec](/.ai-context/contentforge-spec.md) — Reference capability pipeline
-- [Fork Notes](FORK_NOTES.md) — What was kept, stripped, and built new
+[GitHub](https://github.com/indranilbanerjee) · [LinkedIn](https://www.linkedin.com/in/askneelnow/) · [X](https://x.com/askneelnow)
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
-
----
-
-Built by [Indranil Banerjee](https://github.com/indranilbanerjee). Part of the NeelVerse ecosystem.
+MIT — see [LICENSE](LICENSE). The retained upstream code and attribution remain governed by the repository license and fork history.

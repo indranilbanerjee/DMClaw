@@ -1,110 +1,26 @@
-## DMClaw Vision
+# DMClaw Vision
 
-DMClaw is the AI that actually does things.
-It runs on your devices, in your channels, with your rules.
+DMClaw explores an agent-native operating model for digital marketing.
 
-This document explains the current state and direction of the project.
-We are still early, so iteration is fast.
-Project overview and developer docs: [`README.md`](README.md)
-Contribution guide: [`CONTRIBUTING.md`](CONTRIBUTING.md)
+The premise is that adding more agents does not create an organization. Useful autonomy needs context, authority, memory, quality standards, and a clear path back to an accountable person. DMClaw is an attempt to model those pieces as infrastructure.
 
-DMClaw started as a personal playground to learn AI and build something genuinely useful:
-an assistant that can run real tasks on a real computer.
-It evolved through several names and shells: Warelay -> Clawdbot -> Moltbot -> DMClaw.
+## Current phase
 
-The goal: a personal assistant that is easy to use, supports a wide range of platforms, and respects privacy and security.
+The project is in **foundation and architecture**, not production readiness. Its current codebase is a reduced, one-way fork of OpenClaw that supplies gateway, channel, plugin, security, and runtime foundations. The marketing-specific operating layers remain proposed work unless the repository explicitly marks them as implemented.
 
-The current focus is:
+The authoritative boundary is documented in [FORK_NOTES.md](FORK_NOTES.md). The proposed system is described in [DMClaw-Product-Architecture.md](DMClaw-Product-Architecture.md).
 
-Priority:
+## Principles
 
-- Security and safe defaults
-- Bug fixes and stability
-- Setup reliability and first-run UX
+- **Context before action.** Agency, brand, campaign, and task context must travel with the work.
+- **Authority must be explicit.** Autonomy is configured per capability and consequence, not granted globally.
+- **Capabilities over theatre.** Model real functions and contracts instead of giving agents decorative job titles.
+- **Evidence stays inspectable.** Work should produce artifacts, decision records, and quality signals—not disappear into a chat log.
+- **Humans remain accountable.** Automation can increase throughput without obscuring who approved a consequential action.
+- **Open interfaces matter.** Models, tools, and connectors will change; the operating model should not depend on one vendor.
 
-Next priorities:
+## Direction
 
-- Supporting all major model providers
-- Improving support for major messaging channels (and adding a few high-demand ones)
-- Performance and test infrastructure
-- Better computer-use and agent harness capabilities
-- Ergonomics across CLI and web frontend
-- Companion apps on macOS, iOS, Android, Windows, and Linux
+The next layer to prove is identity and operational context: inheritance, overrides, approval rules, and the autonomy dial. Orchestration, knowledge infrastructure, memory, and bundled marketing capabilities follow only after that foundation works end to end.
 
-Contribution rules:
-
-- One PR = one issue/topic. Do not bundle multiple unrelated fixes/features.
-- PRs over ~5,000 changed lines are reviewed only in exceptional circumstances.
-- Do not open large batches of tiny PRs at once; each PR has review cost.
-- For very small related fixes, grouping into one focused PR is encouraged.
-
-## Security
-
-Security in DMClaw is a deliberate tradeoff: strong defaults without killing capability.
-The goal is to stay powerful for real work while making risky paths explicit and operator-controlled.
-
-Canonical security policy and reporting:
-
-- [`SECURITY.md`](SECURITY.md)
-
-We prioritize secure defaults, but also expose clear knobs for trusted high-power workflows.
-
-## Plugins & Memory
-
-DMClaw has an extensive plugin API.
-Core stays lean; optional capability should usually ship as plugins.
-
-Preferred plugin path is npm package distribution plus local extension loading for development.
-If you build a plugin, host and maintain it in your own repository.
-The bar for adding optional plugins to core is intentionally high.
-Plugin docs: [`docs/tools/plugin.md`](docs/tools/plugin.md)
-Community plugin listing + PR bar: https://docs.dmclaw.ai/plugins/community
-
-Memory is a special plugin slot where only one memory plugin can be active at a time.
-Today we ship multiple memory options; over time we plan to converge on one recommended default path.
-
-### Skills
-
-We still ship some bundled skills for baseline UX.
-New skills should be published to ClawHub first (`clawhub.ai`), not added to core by default.
-Core skill additions should be rare and require a strong product or security reason.
-
-### MCP Support
-
-DMClaw supports MCP through `mcporter`: https://github.com/steipete/mcporter
-
-This keeps MCP integration flexible and decoupled from core runtime:
-
-- add or change MCP servers without restarting the gateway
-- keep core tool/context surface lean
-- reduce MCP churn impact on core stability and security
-
-For now, we prefer this bridge model over building first-class MCP runtime into core.
-If there is an MCP server or feature `mcporter` does not support yet, please open an issue there.
-
-### Setup
-
-DMClaw is currently terminal-first by design.
-This keeps setup explicit: users see docs, auth, permissions, and security posture up front.
-
-Long term, we want easier onboarding flows as hardening matures.
-We do not want convenience wrappers that hide critical security decisions from users.
-
-### Why TypeScript?
-
-DMClaw is primarily an orchestration system: prompts, tools, protocols, and integrations.
-TypeScript was chosen to keep DMClaw hackable by default.
-It is widely known, fast to iterate in, and easy to read, modify, and extend.
-
-## What We Will Not Merge (For Now)
-
-- New core skills when they can live on ClawHub
-- Full-doc translation sets for all docs (deferred; we plan AI-generated translations later)
-- Commercial service integrations that do not clearly fit the model-provider category
-- Wrapper channels around already supported channels without a clear capability or security gap
-- First-class MCP runtime in core when `mcporter` already provides the integration path
-- Agent-hierarchy frameworks (manager-of-managers / nested planner trees) as a default architecture
-- Heavy orchestration layers that duplicate existing agent and tool infrastructure
-
-This list is a roadmap guardrail, not a law of physics.
-Strong user demand and strong technical rationale can change it.
+This document describes direction, not a delivery promise or release schedule.

@@ -3,8 +3,10 @@
 **Version:** 1.0
 **Date:** March 17, 2026
 **Author:** Indranil "Neel" Banerjee
-**Status:** Foundational Architecture — Pre-Implementation
-**Classification:** Proprietary — NeelVerse Ecosystem
+**Status:** Foundational architecture — pre-implementation
+**Classification:** Public design document in an MIT-licensed repository
+
+> This document describes proposed architecture. Except where the repository explicitly says otherwise, the marketing-specific layers are not implemented as a production-ready system. See [FORK_NOTES.md](FORK_NOTES.md) for the inherited-versus-build-new boundary.
 
 ---
 

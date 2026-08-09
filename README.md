@@ -48,6 +48,10 @@ DMClaw is not seeking broad feature expansion while its vertical foundation is s
 
 [GitHub](https://github.com/indranilbanerjee) · [LinkedIn](https://www.linkedin.com/in/askneelnow/) · [X](https://x.com/askneelnow)
 
+## Support the public work
+
+If this architecture or its documentation is useful, [GitHub Sponsors](https://github.com/sponsors/indranilbanerjee) helps fund maintenance, compatibility work, and carefully scoped experiments in the open. Sponsorship does not create a private support queue or a delivery commitment.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). The retained upstream code and attribution remain governed by the repository license and fork history.
